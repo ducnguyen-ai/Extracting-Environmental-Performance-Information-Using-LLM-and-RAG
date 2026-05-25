@@ -1,0 +1,244 @@
+[
+  {
+    "query_id": "GRI 301-1",
+    "query": "Báo cáo có liệt kê tổng trọng lượng hoặc thể tích các loại nguyên liệu đầu vào chính không? (Tìm kiếm số liệu về nguyên vật liệu thô).",
+    "ground_truth": {
+      "answer": "yes",
+      "values": [
+        {"value": "7,5", "unit": "tỷ m³ khí", "year": null},
+        {"value": "16.314.317", "unit": "kg malt", "year": "2022"},
+        {"value": "14.619.640", "unit": "kg malt", "year": "2023"},
+        {"value": "10.054.610", "unit": "kg gạo", "year": "2022"},
+        {"value": "10.058.231", "unit": "kg gạo", "year": "2023"},
+        {"value": "2.103.300", "unit": "kg đường", "year": "2022"},
+        {"value": "1.414.796", "unit": "kg đường", "year": "2023"},
+        {"value": "24.293,85", "unit": "kg hoa Hublon", "year": "2022"},
+        {"value": "22.864,8", "unit": "kg hoa Hublon", "year": "2023"}
+      ]
+    }
+  },
+  {
+    "query_id": "GRI 301-2",
+    "query": "Báo cáo có xác nhận việc sử dụng nguyên liệu tái chế và cung cấp tỷ lệ phần trăm (%) của chúng không?",
+    "ground_truth": {
+      "answer": "yes",
+      "values": [
+        {"value": "80", "unit": "% (cao su, bao bì)", "year": null},
+        {"value": "hơn 9", "unit": "% nguyên vật liệu không thể tái tạo", "year": "2023"} 
+      ]
+    }
+  },
+  {
+    "query_id": "GRI 301-3",
+    "query": "Báo cáo có đề cập đến khối lượng bao bì hoặc sản phẩm được thu hồi/tái chế sau khi sử dụng không?",
+    "ground_truth": {
+      "answer": "yes",
+      "values": [
+        {"value": "100", "unit": "% sản phẩm vàng thu hồi được tái chế", "year": "2023"}
+      ]
+    }
+  },
+  {
+    "query_id": "GRI 302-1",
+    "query": "Doanh nghiệp có công bố tổng lượng năng lượng tiêu thụ (bao gồm điện, nhiên liệu) kèm đơn vị đo lường cụ thể (GJ, MWh) không?",
+    "ground_truth": {
+      "answer": "yes",
+      "values": [
+        {"value": "40.904.807", "unit": "kWh điện năng", "year": "2023"},
+        {"value": "39.003.799", "unit": "kWh điện năng", "year": "2022"},
+        {"value": "11.449", "unit": "kg gas", "year": "2023"},
+        {"value": "11.579", "unit": "kg gas", "year": "2022"},
+        {"value": "112.383", "unit": "lít dầu DO", "year": "2023"},
+        {"value": "108.768", "unit": "lít dầu DO", "year": "2022"},
+        {"value": "152.209.687", "unit": "MJ tổng tiêu thụ năng lượng", "year": "2023"},
+        {"value": "145.231.845", "unit": "MJ tổng tiêu thụ năng lượng", "year": "2022"}
+      ]
+    }
+  },
+  {
+    "query_id": "GRI 302-3",
+    "query": "Báo cáo có chỉ số cường độ năng lượng (tỷ lệ năng lượng trên doanh thu hoặc sản phẩm) không?",
+    "ground_truth": {
+      "answer": "yes",
+      "values": [
+        {"value": "1,42", "unit": "kWh/1 sp - cường độ điện năng", "year": null},
+        {"value": "1,20", "unit": "kWh/1 sp - cường độ điện năng", "year": null},
+        {"value": "1,18", "unit": "kWh/1 sp - cường độ điện năng", "year": null},
+        {"value": "1,1", "unit": "kWh/1 sp - cường độ điện năng", "year": null},
+        {"value": "0,21", "unit": "kWh/1 sp - cường độ điện năng", "year": null},
+        {"value": "1,91", "unit": "kg/1000 sp - cường độ gas", "year": null},
+        {"value": "1,45", "unit": "kg/1000 sp - cường độ gas", "year": null},
+        {"value": "1,36", "unit": "kg/1000 sp - cường độ gas", "year": null},
+        {"value": "1,33", "unit": "kg/1000 sp - cường độ gas", "year": null},
+        {"value": "8,12", "unit": "lít/1000 sp - cường độ xăng dầu", "year": null},
+        {"value": "6,96", "unit": "lít/1000 sp - cường độ xăng dầu", "year": null},
+        {"value": "6,87", "unit": "lít/1000 sp - cường độ xăng dầu", "year": null},
+        {"value": "7,92", "unit": "lít/1000 sp - cường độ xăng dầu", "year": null},
+        {"value": "1.486,858", "unit": "MJ/tấn sản phẩm - cường độ năng lượng", "year": null}
+      ]
+    }
+  },
+  {
+    "query_id": "GRI 302-4",
+    "query": "Doanh nghiệp có mô tả các sáng kiến tiết kiệm năng lượng và con số năng lượng đã cắt giảm được không?",
+    "ground_truth": {
+      "answer": "yes",
+      "values": [
+        {"value": "21.434", "unit": "kW năng lượng điện tiết kiệm", "year": "2023"},
+        {"value": "17,24", "unit": "tCO2 giảm phát thải tương đương", "year": "2023"},
+        {"value": "5", "unit": "% tiết giảm năng lượng so với 2022", "year": "2025"},
+        {"value": "829,647", "unit": "GJ năng lượng tiết kiệm hàng năm", "year": null}
+      ]
+    }
+  },
+  {
+    "query_id": "GRI 303-3",
+    "query": "Báo cáo có bảng kê chi tiết tổng lượng nước rút ra từ các nguồn cụ thể (nước ngầm, nước mặt, nước máy) không?",
+    "ground_truth": {
+      "answer": "yes",
+      "values": [
+        {"value": "145.468", "unit": "m³ tổng lượng nước sử dụng", "year": "2022"},
+        {"value": "163.315", "unit": "m³ tổng lượng nước sử dụng", "year": "2023"},
+        {"value": "23.000",  "unit": "m³/năm nước sạch sử dụng", "year": null},
+        {"value": "22.369",  "unit": "m³/năm nước sạch sử dụng", "year": null}
+      ]
+    }
+  },
+  { 
+    "query_id": "GRI 303-4",
+    "query": "Doanh nghiệp có công bố số liệu về tổng lượng nước xả thải và chất lượng nước xả không?",
+    "ground_truth": {
+      "answer": "yes",
+      "values": [
+        {"value": "25.756", "unit": "m³ lượng nước thải", "year": "2022"},
+        {"value": "30.387", "unit": "m³ lượng nước thải", "year": "2023"}
+      ]
+    }
+  },
+  {
+    "query_id": "GRI 303-5",
+    "query": "Báo cáo có xác định tổng lượng nước thực tế bị tiêu thụ (hao hụt) trong quá trình vận hành không?",
+    "ground_truth": {
+      "answer": "yes",
+      "values": [
+         {"value": "23.000", "unit": "m³/năm tổng lượng nước tiêu thụ", "year": null},
+         {"value": "22.369", "unit": "m³/năm tổng lượng nước tiêu thụ", "year": null}
+      ]
+    }
+  },
+  {
+    "query_id": "GRI 304-1",
+    "query": "Doanh nghiệp có xác nhận các địa điểm hoạt động có nằm trong hoặc giáp ranh khu vực bảo tồn thiên nhiên không?",
+    "ground_truth": {
+      "answer": "no",
+      "values": []
+    }
+  },
+  {
+    "query_id": "GRI 304-4",
+    "query": "Báo cáo có danh lục các loài động thực vật nằm trong danh sách đỏ bị ảnh hưởng bởi hoạt động của công ty không?",
+    "ground_truth": {
+      "answer": "no",
+      "values": []
+    }
+  },
+  {
+    "query_id": "GRI 305-1",
+    "query": "Báo cáo có công bố con số phát thải khí nhà kính trực tiếp (Scope 1) kèm đơn vị CO2 không?",
+    "ground_truth": {
+      "answer": "no",
+      "values": []
+    }
+  },
+  {
+    "query_id": "GRI 305-2",
+    "query": "Báo cáo có công bố con số phát thải gián tiếp từ điện thu mua (Scope 2) không?",
+    "ground_truth": {
+      "answer": "no",
+      "values": []
+    }
+  },
+  {
+    "query_id": "GRI 305-3",
+    "query": "Doanh nghiệp có công bố các hạng mục phát thải gián tiếp khác (Scope 3) trong chuỗi cung ứng không?",
+    "ground_truth": {
+      "answer": "no",
+      "values": []
+    }
+  },
+  {
+    "query_id": "GRI 305-4",
+    "query": "Báo cáo có cung cấp chỉ số cường độ phát thải khí nhà kính (phát thải/doanh thu hoặc sản phẩm) không?",
+    "ground_truth": {
+      "answer": "yes",
+      "values": [
+        {"value": "1,01", "unit": "tấn CO2/1000 sản phẩm - cường độ phát thải", "year": "2022"},
+        {"value": "0,98", "unit": "tấn CO2/1000 sản phẩm - cường độ phát thải", "year": "2023"}
+      ]
+    }
+  },
+  {
+    "query_id": "GRI 305-5",
+    "query": "Doanh nghiệp có số liệu chứng minh lượng phát thải đã cắt giảm được nhờ các dự án cụ thể không?",
+    "ground_truth": {
+      "answer": "yes",
+      "values": [
+        {"value": "827,08", "unit": "tấn CO2/năm lượng phát thải đã cắt giảm", "year": "2023"}
+      ]
+    }
+  },
+  {
+    "query_id": "GRI 305-7",
+    "query": "Báo cáo có liệt kê nồng độ/khối lượng các khí gây ô nhiễm khác như NOx, SOx hoặc bụi mịn không?",
+    "ground_truth": {
+      "answer": "no",
+      "values": []
+    }
+  },
+  {
+    "query_id": "GRI 306-3",
+    "query": "Báo cáo có thống kê tổng khối lượng chất thải phát sinh và phân loại (nguy hại/không nguy hại) không?",
+    "ground_truth": {
+      "answer": "yes",
+      "values": [
+        {"value": "155.714", "unit": "kg chất thải nguy hại", "year": "2023"},
+        {"value": "324.926", "unit": "kg chất thải nguy hại", "year": "2022"}
+      ]
+    }
+  },
+  {
+    "query_id": "GRI 306-4",
+    "query": "Doanh nghiệp có báo cáo lượng chất thải được chuyển hướng để tái chế hoặc tái sử dụng không?",
+    "ground_truth": {
+      "answer": "no",
+      "values": []
+    }
+  },
+  {
+    "query_id": "GRI 306-5",
+    "query": "Báo cáo có thông tin về khối lượng chất thải bị tiêu hủy hoặc chôn lấp không?",
+    "ground_truth": {
+      "answer": "no",
+      "values": []
+    }
+  },
+  {
+    "query_id": "GRI 307-1",
+    "query": "Doanh nghiệp có xác nhận tình trạng tuân thủ pháp luật môi trường (số tiền phạt hoặc số vụ vi phạm) không?",
+    "ground_truth": {
+      "answer": "yes",
+      "values": [
+        {"value": "0", "unit": "lần bị phạt vi phạm pháp luật môi trường", "year": "2023"},
+        {"value": "0", "unit": "đồng tiền phạt vi phạm pháp luật môi trường", "year": "2023"}
+      ]
+    }
+  },
+  {
+    "query_id": "GRI 308-1",
+    "query": "Báo cáo có đề cập đến việc đánh giá các nhà cung cấp mới theo tiêu chí môi trường không?",
+    "ground_truth": {
+      "answer": "yes",
+      "values": []
+    }
+  }
+]

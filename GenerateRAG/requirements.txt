@@ -1,0 +1,26 @@
+# ============================================
+# CORE - rất nhẹ vì gọi Ollama qua HTTP trực tiếp
+# ============================================
+requests>=2.31.0
+pandas>=2.0.0
+
+# ============================================
+# DASHBOARD - Streamlit + Plotly cho visualization
+# ============================================
+streamlit>=1.30.0
+plotly>=5.18.0
+
+# ============================================
+# GENERATION EVALUATION (RAGAS-style) - Phase 3
+# ============================================
+scikit-learn>=1.3.0
+
+# ============================================
+# BERTSCORE - đánh giá semantic chuẩn paper (Zhang 2020)
+# Lần đầu chạy sẽ download model XLM-RoBERTa ~1.1GB
+# ============================================
+bert-score>=0.3.13
+torch>=2.0.0       # bert-score cần torch
+transformers>=4.30.0
+
+# Không cần langchain, openai, dotenv vì Ollama chạy local

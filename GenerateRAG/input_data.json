@@ -1,0 +1,1674 @@
+[
+  {
+    "query_id": "GRI 301-1",
+    "query": "Báo cáo có liệt kê tổng trọng lượng hoặc thể tích các loại nguyên liệu đầu vào chính không? (Tìm kiếm số liệu về nguyên vật liệu thô).",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -6.6367,
+        "gri_code_retrieved": "GRI 301-1",
+        "doc_id": 192,
+        "text": "Các nguyên liêu chính san xuất thành phẩm gồm: dầu cọ, dầu hạt đậu nành, dầu hoa hướng dương, dầu hạt cải,."
+      },
+      {
+        "rank": 2,
+        "score": -6.9219,
+        "gri_code_retrieved": "GRI 301-1",
+        "doc_id": 509,
+        "text": "Nguyên vật liệu, năng lượng chính dùng cho sản xuất bao gồm: Muối công nghiệp (NaCl), Cát trắng, Lưu huỳnh (S), Phốt pho vàng (P4), Quặng apatit, BaCl2, điện,."
+      },
+      {
+        "rank": 3,
+        "score": -7.25,
+        "gri_code_retrieved": "GRI 301-1",
+        "doc_id": 235,
+        "text": "lượng sử dụng thực tế Ghi chú Nguyên vật liệu chính Triệu đồng 94.647 Vật liệu phụ Triệu đồng 54.884."
+      },
+      {
+        "rank": 4,
+        "score": -7.7109,
+        "gri_code_retrieved": "GRI 301-2",
+        "doc_id": 236,
+        "text": "vn b) Báo cáo tỉ lệ phần trăm nguyên vật liệu được tái chế được sử dụng để sản xuất sản phẩm và dịch vụ chính của tổ chức."
+      },
+      {
+        "rank": 5,
+        "score": -7.9258,
+        "gri_code_retrieved": "GRI 301-1",
+        "doc_id": 418,
+        "text": "Tổng lượng nguyên vật liệu được sử dụng để sản xuất và đóng gói các sản phẩm và dịch vụ chính của tổ chức trong năm Do đặc thù của ngành dầu khí là sản xuất và vận chuyển sản phẩm bằng đường ống nên không có nguyên vật liệu dạng thô mà PV GAS sử dụng Khí tự nhiên làm nguyên liệu sản xuất: Khí đầu vào: 7,5 tỷ m3 khí."
+      },
+      {
+        "rank": 6,
+        "score": -8.5938,
+        "gri_code_retrieved": "GRI 301-1",
+        "doc_id": 234,
+        "text": "Quản lý nguồn nguyên vật liệu: a) Tổng lượng nguyên vật liệu được sử dụng để sản xuất và đóng gói các sản phẩm và dịch vụ chính của tổ chức trong năm."
+      },
+      {
+        "rank": 7,
+        "score": -8.9531,
+        "gri_code_retrieved": "GRI 302-3",
+        "doc_id": 108,
+        "text": "GIA TĂNG NỘI LỰC VƯỢT QUA THÁCH THỨC KHẲNG ĐỊNH VỊ THẾ NÂNG TẦM VƯƠN CAO BÁO CÁO PHÁT TRIỂN BỀN VỮNG NĂNG LƯỢNG NĂM THỐNG KÊ Sản xuất Cải tiến mô hình sản xuất, R&D, đào tạo Điện (Kwh) 2.415.948 2.793.056 4.476.578 3.423,646 670.069 Bình quân (kwh/1 sp) 1,42 1,20 1,18 1,1 0,21 Gas (kg) 3.735 3.375 5.172 4.095 Bình quân (kg / 1000 sp) 1,91 1,45 1,36 1,33 Xăng/ Dầu (lít) 15.848 16.254 26.123 24.443 Bình quân (lít/ 1000 sp) 8,12 6,96 6,87 7,92."
+      },
+      {
+        "rank": 8,
+        "score": -9.0234,
+        "gri_code_retrieved": "GRI 301-1",
+        "doc_id": 536,
+        "text": "CHƯƠNG 6: PHÁT TRIỂN BỀN VỮNG VỀ QUẢN LÝ NGUỒN NGUYÊN VẬT LIỆU NVL chính Năm 2022 Năm 2023 Nhận xét Malt (kg) 16.314.317 14.619.640 Năm 2023 giảm 10,4% so với năm 2022 Gạo (kg) 10.054.610 10.058.231 Năm 2023 tăng 0,04% so với năm 2022 Đường (kg) 2.103.300 1.414.796 Năm 2023 giảm 32,7% so với năm 2022 Hoa Hublon (kg) 24.293,85 22.864,8 Năm 2023 giảm 5,9% so với năm 2022 Lượng NVL chính được sử dụng để sản xuất các sản phẩm chính của 2 nhà máy Mê Linh và Hoàng Hoa Thám của HABECO giảm do tổng sản lượng thành phẩm sản xuất giảm 6,74% so với năm 2022 cụ thể như sau: Tỉ lệ NVL tái chế được sử dụng để sản xuất từ sản phẩm chính, dịch vụ chính của HABECO năm 2023 là 22,49% giảm 0,13% so với năm."
+      },
+      {
+        "rank": 9,
+        "score": -9.4375,
+        "gri_code_retrieved": "GRI 301-2",
+        "doc_id": 91,
+        "text": "Vật liệu được tái chế: vật liệu thay thế cho nguyên vật liệu nguyên sinh, được mua hoặc thu được từ các nguồn nội bộ hay bên ngoài và không phải là các sản phẩm phụ và đầu ra phi sản phẩm được tổ chức sản xuất."
+      },
+      {
+        "rank": 10,
+        "score": -9.4922,
+        "gri_code_retrieved": "GRI 306-4",
+        "doc_id": 391,
+        "text": "Đ ối với các sản phẩm phế có thể tái chế để sản xuất lại chỉ chiếm một phần nhỏ do hầu hết yêu cầu nguyên liệu đầu vào của các chủng loại sản phẩm đều là hạt nhựa nguyên sinh, tuy nhiên việc tái chế giúp Nhựa Tiền Phong không cần sử dụng nguyên vật liệu tái chế mua ngoài và phát sinh phế liệu cần xử lý trong quá trình sản xuất."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 301-2",
+    "query": "Báo cáo có xác nhận việc sử dụng nguyên liệu tái chế và cung cấp tỷ lệ phần trăm (%) của chúng không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -3.5234,
+        "gri_code_retrieved": "GRI 301-2",
+        "doc_id": 236,
+        "text": "vn b) Báo cáo tỉ lệ phần trăm nguyên vật liệu được tái chế được sử dụng để sản xuất sản phẩm và dịch vụ chính của tổ chức."
+      },
+      {
+        "rank": 2,
+        "score": -5.9375,
+        "gri_code_retrieved": "GRI 301-2",
+        "doc_id": 421,
+        "text": "Báo cáo tỉ lệ phần trăm nguyên vật liệu được tái chế được sử dụng để sản xuất sản phẩm và dịch vụ chính của tổ chức Khí khô thương phẩm: 7,2 tỷ m3 Tỉ lệ: 98,3 % Khí là nguồn năng lượng sạch và ngày càng chiếm tỷ trọng lớn trong cơ cấu năng lượng sơ cấp của Việt Nam."
+      },
+      {
+        "rank": 3,
+        "score": -7.2773,
+        "gri_code_retrieved": "GRI 303-3",
+        "doc_id": 246,
+        "text": "b) Tỷ lệ phần trăm và tổng lượng nước tái chế và tái sử."
+      },
+      {
+        "rank": 4,
+        "score": -7.4883,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 424,
+        "text": "y Các báo cáo sáng kiến tiết kiệm năng lượng (cung cấp các sản phẩm và dịch vụ tiết kiệm năng lượng hoặc sử dụng năng lượng tái tạo); báo cáo kết quả của các sáng kiến này:."
+      },
+      {
+        "rank": 5,
+        "score": -7.6797,
+        "gri_code_retrieved": "GRI 301-2",
+        "doc_id": 88,
+        "text": "Hiện tại, nguyên vật liệu có thể tái tạo chiếm trên 80% (cao su, bao bì)"
+      },
+      {
+        "rank": 6,
+        "score": -8.0312,
+        "gri_code_retrieved": "GRI 301-2",
+        "doc_id": 98,
+        "text": "ĐỒNG THỜI, VIỆC TÁI SỬ DỤNG VÀ TUẦN HOÀN NGUỒN NGUYÊN VẬT LIỆU KHÔNG CHỈ GIÚP TIẾT KIỆM CHI PHÍ MÀ CÒN GIẢM THIỂUTÁC ĐỘNG TIÊU CỰC ĐẾN MÔI TRƯỜNG, GÓP PHẦN XÂY DỰNG MỘT NỀN KINH TẾ BỀN VỮNG VÀ THÂN THIỆN VỚI THIÊN NHIÊN."
+      },
+      {
+        "rank": 7,
+        "score": -8.0391,
+        "gri_code_retrieved": "GRI 301-1",
+        "doc_id": 270,
+        "text": "Sử dụng nguyên vật liệu bền vững Tần suất xảy ra Điểm 1 Điểm 2 Điểm 3 Điểm 4 khoảng thời gian Có thể xảy ra trên 1 năm/lần Xảy ra từ hàng quý đến năm Xảy ra hàng tuần đến hàng tháng Xảy ra từ ngày đến tuần Mức độ tác động Mức độ ô nhiễm (S) Điểm 1 Điểm 2 Điểm 3 Điểm 4 Phạm vi tác động Rất nhỏ và không nổi bật Cục bộ Cục bộ và trong công ty Công ty và bên ngoài Nồng độ gây ô nhiễm so với tiêu chuẩn môi trường Dưới ngưỡng cho phép đến 1 lần 1 đến 1,5 lần 1,5 lần Sử dụng các loại tài nguyên thiên nhiên Dùng nguồn năng lượng sạch (gió, ánh sáng mặt trời) Sử dụng thổ nhưỡng, nước."
+      },
+      {
+        "rank": 8,
+        "score": -8.1172,
+        "gri_code_retrieved": "GRI 301-2",
+        "doc_id": 89,
+        "text": "Năm 2023, hơn 9% nguyên vật liệu không thể tái tạo đã được PNJ tái sử dụng tập trung chủ yếu ở nguyên liệu vàng với tỷ lệ 100% sản phẩm vàng thu hồi được tái chế."
+      },
+      {
+        "rank": 9,
+        "score": -8.2188,
+        "gri_code_retrieved": "GRI 301-2",
+        "doc_id": 91,
+        "text": "Vật liệu được tái chế: vật liệu thay thế cho nguyên vật liệu nguyên sinh, được mua hoặc thu được từ các nguồn nội bộ hay bên ngoài và không phải là các sản phẩm phụ và đầu ra phi sản phẩm được tổ chức sản xuất."
+      },
+      {
+        "rank": 10,
+        "score": -8.2266,
+        "gri_code_retrieved": "GRI 303-3",
+        "doc_id": 465,
+        "text": "Nhấn mạnh tầm quan trọng của việc sử dụng điện từ các nguồn tái tạo thay vì điện từ máy phát, tiết kiệm nước và tăng cường sử dụng vật liệu tái chế."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 301-3",
+    "query": "Báo cáo có đề cập đến khối lượng bao bì hoặc sản phẩm được thu hồi/tái chế sau khi sử dụng không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -7.6367,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 361,
+        "text": "Trong năm 2023, Công ty không có vi phạm về các quy định Pháp luật về môi trường: Số lần bị phạt: 0 lần Số tiền bị phạt: 0 đồng GRI GRI GRI BÁO CÁO THƯỜNG NIÊN 2023 THÔNG TIN CHUNG CHIẾN LƯỢC PHÁT TRIỂN TÌNH HÌNH HOẠT ĐỘNG BÁO CÁO PHÁT TRIỂN BỀN VỮNG QUẢN TRỊ CÔNG TY BÁO CÁO TÀI CHÍNH."
+      },
+      {
+        "rank": 2,
+        "score": -7.75,
+        "gri_code_retrieved": "GRI 301-2",
+        "doc_id": 236,
+        "text": "vn b) Báo cáo tỉ lệ phần trăm nguyên vật liệu được tái chế được sử dụng để sản xuất sản phẩm và dịch vụ chính của tổ chức."
+      },
+      {
+        "rank": 3,
+        "score": -8.8203,
+        "gri_code_retrieved": "GRI 301-2",
+        "doc_id": 421,
+        "text": "Báo cáo tỉ lệ phần trăm nguyên vật liệu được tái chế được sử dụng để sản xuất sản phẩm và dịch vụ chính của tổ chức Khí khô thương phẩm: 7,2 tỷ m3 Tỉ lệ: 98,3 % Khí là nguồn năng lượng sạch và ngày càng chiếm tỷ trọng lớn trong cơ cấu năng lượng sơ cấp của Việt Nam."
+      },
+      {
+        "rank": 4,
+        "score": -8.9531,
+        "gri_code_retrieved": "GRI 301-2",
+        "doc_id": 88,
+        "text": "Hiện tại, nguyên vật liệu có thể tái tạo chiếm trên 80% (cao su, bao bì)"
+      },
+      {
+        "rank": 5,
+        "score": -9.0234,
+        "gri_code_retrieved": "GRI 301-2",
+        "doc_id": 93,
+        "text": "Tỷ lệ tái chế từ sản phẩm được thu hồi: 100% Tỷ trọng khối lượng nguyên liệu tái chế: hơn 9% Trong năm 2024, PNJ tiếp tục duy trì chính sách thu hồi sản phẩm và thực hiện tái sử dụng nguồn nguyên vật liệu không thể tái tạo trong sản xuất SỬ DỤNG HIỆU QUẢ, KHÔNG LÃNG PHÍ NGUỒN VẬT LIỆU CÓ THỂ TÁI TẠO Các vật liệu có thể tái tạo được PNJ xác định và đánh giá hiệu quả sử dụng ở mỗi công đoạn sản xuất."
+      },
+      {
+        "rank": 6,
+        "score": -9.0859,
+        "gri_code_retrieved": "GRI 302-1",
+        "doc_id": 276,
+        "text": "Khí gas phục vụ nghiên cứu sản phẩm: 1.367 kg."
+      },
+      {
+        "rank": 7,
+        "score": -9.2031,
+        "gri_code_retrieved": "GRI 306-4",
+        "doc_id": 391,
+        "text": "Đ ối với các sản phẩm phế có thể tái chế để sản xuất lại chỉ chiếm một phần nhỏ do hầu hết yêu cầu nguyên liệu đầu vào của các chủng loại sản phẩm đều là hạt nhựa nguyên sinh, tuy nhiên việc tái chế giúp Nhựa Tiền Phong không cần sử dụng nguyên vật liệu tái chế mua ngoài và phát sinh phế liệu cần xử lý trong quá trình sản xuất."
+      },
+      {
+        "rank": 8,
+        "score": -9.3203,
+        "gri_code_retrieved": "GRI 303-5",
+        "doc_id": 120,
+        "text": "Lượng nước trung bình trên sản phẩm giảm từ 16,3% xuống còn 13,67%."
+      },
+      {
+        "rank": 9,
+        "score": -9.4531,
+        "gri_code_retrieved": "GRI 301-2",
+        "doc_id": 89,
+        "text": "Năm 2023, hơn 9% nguyên vật liệu không thể tái tạo đã được PNJ tái sử dụng tập trung chủ yếu ở nguyên liệu vàng với tỷ lệ 100% sản phẩm vàng thu hồi được tái chế."
+      },
+      {
+        "rank": 10,
+        "score": -9.6484,
+        "gri_code_retrieved": "GRI 301-2",
+        "doc_id": 91,
+        "text": "Vật liệu được tái chế: vật liệu thay thế cho nguyên vật liệu nguyên sinh, được mua hoặc thu được từ các nguồn nội bộ hay bên ngoài và không phải là các sản phẩm phụ và đầu ra phi sản phẩm được tổ chức sản xuất."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 302-1",
+    "query": "Doanh nghiệp có công bố tổng lượng năng lượng tiêu thụ (bao gồm điện, nhiên liệu) kèm đơn vị đo lường cụ thể (GJ, MWh) không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -5.8711,
+        "gri_code_retrieved": "GRI 301-1",
+        "doc_id": 507,
+        "text": "Nguyên vật liệu và năng lượng là hai yếu tố quan trọng trong quá trình sản xuất kinh doanh của bất kỳ doanh nghiệp nào."
+      },
+      {
+        "rank": 2,
+        "score": -5.8984,
+        "gri_code_retrieved": "GRI 302-1",
+        "doc_id": 457,
+        "text": "B C RT TX9N B8N àNJ Loại năng lượng Đơn vị MHT MCH MML zăng lượng không tái tạo ٢điện than, xăng dầu dieselن khí dầu mȡ hóa lȡng ٢nG٣, khí thiên nhiên hóa lȡng ٢nzG٣ Ghnăm 1.260.471 1.203.675 181.502 212.846 67.633 49.277 zăng lượng tái tạo từ sinh khối ٢trấu, mùn cưa٣ Ghnăm - - 1.436.407 1.396.456 59.735 93.932 Tổng mức tiêu thụ năng lượng GJ/năm 1.260.471 1.203.675 1.617.909 1.609.301 127.368 143.209"
+      },
+      {
+        "rank": 3,
+        "score": -6.0,
+        "gri_code_retrieved": "GRI 302-1",
+        "doc_id": 373,
+        "text": "Tổng năng lượng tiêu thụ năm 2023 là 145.231.845 MJ và 2022 là 40.904.807MJ."
+      },
+      {
+        "rank": 4,
+        "score": -6.332,
+        "gri_code_retrieved": "GRI 302-3",
+        "doc_id": 108,
+        "text": "GIA TĂNG NỘI LỰC VƯỢT QUA THÁCH THỨC KHẲNG ĐỊNH VỊ THẾ NÂNG TẦM VƯƠN CAO BÁO CÁO PHÁT TRIỂN BỀN VỮNG NĂNG LƯỢNG NĂM THỐNG KÊ Sản xuất Cải tiến mô hình sản xuất, R&D, đào tạo Điện (Kwh) 2.415.948 2.793.056 4.476.578 3.423,646 670.069 Bình quân (kwh/1 sp) 1,42 1,20 1,18 1,1 0,21 Gas (kg) 3.735 3.375 5.172 4.095 Bình quân (kg / 1000 sp) 1,91 1,45 1,36 1,33 Xăng/ Dầu (lít) 15.848 16.254 26.123 24.443 Bình quân (lít/ 1000 sp) 8,12 6,96 6,87 7,92."
+      },
+      {
+        "rank": 5,
+        "score": -6.4219,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 554,
+        "text": "Tất cả các hoạt động đều hướng đến sự phát triển bền vững của doanh nghiệp, giúp tăng năng suất, tiết kiệm nguyên nhiên liệu, tiết kiệm năng lượng, tăng hiệu quả kinh doanh và lợi nhuận, góp phần bảo vệ môi trường và lợi ích cộng đồng."
+      },
+      {
+        "rank": 6,
+        "score": -7.1914,
+        "gri_code_retrieved": "GRI 302 - 4",
+        "doc_id": 348,
+        "text": "Hàng năm, Công ty đã thực hiện kiểm toán năng lượng theo quy định Pháp luật, thực hiện các giải pháp nhằm tối ưu hóa nguồn điện năng sử dụng."
+      },
+      {
+        "rank": 7,
+        "score": -7.2852,
+        "gri_code_retrieved": "GRI 302-1",
+        "doc_id": 450,
+        "text": "Hiện tại, hơn 50% tổng năng lượng tiêu thụ của Masan và cơ sở của các công ty con là các nguồn tái tạo như sinh khối và nhiên liệu sinh học."
+      },
+      {
+        "rank": 8,
+        "score": -7.4727,
+        "gri_code_retrieved": "GRI 302-1",
+        "doc_id": 382,
+        "text": "Điện năng kWh 40.904.807 39.003.799 Ga Kg 11.449 11.579 Dầu DO Lít 112.383 108.768 Tổng tiêu thụ năng lượng MJ 152.209.687 145.231.845 Tổng sản lượng Tấn 98.132 97.677 Tiêu thụ năng lượng bình quân/tấn sản phẩm MJ/Tấn 1.551,078 1.486,858 STT ĐVT Chỉ tiêu (Bảng tiêu thụ điện năng và tổng tiêu thụ năng lượng) 38.000.000 140.000.000 144.000.000 145.231.850 152.209.687 148.000.000 152.000.000 39.003.799 40.904.807 Điện năng Tổng tiêu thụ năng lượng (MJ) Gas (kg) 38.500.000 39.000.000 39.500.000 40.000.000 40.500.000 41.000.000 41.500.000 BIỂU ĐỒ TỔNG TIÊU THỤ NĂNG LƯỢNG (MJ)."
+      },
+      {
+        "rank": 9,
+        "score": -7.4805,
+        "gri_code_retrieved": "GRI 305 - 5",
+        "doc_id": 353,
+        "text": "Nhằm giảm phát thải khí nhà kính, Công ty đã thực hiện các giải pháp sử dụng hiệu quả điện năng tiêu thụ như: Kiểm toán năng lượng Tối ưu hoá các thiết bị tiêu thụ điện Tiết kiệm điện sử dụng."
+      },
+      {
+        "rank": 10,
+        "score": -7.4961,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 353,
+        "text": "Theo đó, Công ty đã đưa ra một số giải pháp kiểm soát và thực hiện tuân thủ theo Bộ Định mức Kinh tế Kỹ thuật của Công ty: luôn kiểm soát tốt về mặt tiêu hao hàng năm và tiết giảm năng lượng."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 302-3",
+    "query": "Báo cáo có chỉ số cường độ năng lượng (tỷ lệ năng lượng trên doanh thu hoặc sản phẩm) không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -6.4844,
+        "gri_code_retrieved": "GRI 302-3",
+        "doc_id": 108,
+        "text": "GIA TĂNG NỘI LỰC VƯỢT QUA THÁCH THỨC KHẲNG ĐỊNH VỊ THẾ NÂNG TẦM VƯƠN CAO BÁO CÁO PHÁT TRIỂN BỀN VỮNG NĂNG LƯỢNG NĂM THỐNG KÊ Sản xuất Cải tiến mô hình sản xuất, R&D, đào tạo Điện (Kwh) 2.415.948 2.793.056 4.476.578 3.423,646 670.069 Bình quân (kwh/1 sp) 1,42 1,20 1,18 1,1 0,21 Gas (kg) 3.735 3.375 5.172 4.095 Bình quân (kg / 1000 sp) 1,91 1,45 1,36 1,33 Xăng/ Dầu (lít) 15.848 16.254 26.123 24.443 Bình quân (lít/ 1000 sp) 8,12 6,96 6,87 7,92."
+      },
+      {
+        "rank": 2,
+        "score": -6.5742,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 361,
+        "text": "Trong năm 2023, Công ty không có vi phạm về các quy định Pháp luật về môi trường: Số lần bị phạt: 0 lần Số tiền bị phạt: 0 đồng GRI GRI GRI BÁO CÁO THƯỜNG NIÊN 2023 THÔNG TIN CHUNG CHIẾN LƯỢC PHÁT TRIỂN TÌNH HÌNH HOẠT ĐỘNG BÁO CÁO PHÁT TRIỂN BỀN VỮNG QUẢN TRỊ CÔNG TY BÁO CÁO TÀI CHÍNH."
+      },
+      {
+        "rank": 3,
+        "score": -7.7383,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 424,
+        "text": "y Các báo cáo sáng kiến tiết kiệm năng lượng (cung cấp các sản phẩm và dịch vụ tiết kiệm năng lượng hoặc sử dụng năng lượng tái tạo); báo cáo kết quả của các sáng kiến này:."
+      },
+      {
+        "rank": 4,
+        "score": -7.7656,
+        "gri_code_retrieved": "GRI 302-1",
+        "doc_id": 365,
+        "text": "Năng lượng tiêu thụ: 1.486,858 mJ/tấn sản phẩm."
+      },
+      {
+        "rank": 5,
+        "score": -7.9297,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 548,
+        "text": "Hàng tháng thống kê và đánh giá mức độ hoàn thành công việc có xem xét tiêu chí sử dụng năng lượng tiết kiệm, hiệu quả."
+      },
+      {
+        "rank": 6,
+        "score": -8.6562,
+        "gri_code_retrieved": "GRI 305 - 2",
+        "doc_id": 351,
+        "text": "HIỆU QUẢ HOẠT ĐỘNG VỀ MÔI TRƯỜNG (GRI 300 - tiếp theo) Hiệu quả hoạt động của Hiệu quả hoạt động của Nhựa Bình Minh tại các lĩnh vực Nhựa Bình Minh tại các lĩnh vực trọng yếu năm 2023 trọng yếu năm 2023 (tiếp theo) (tiếp theo) Phát thải Lượng phát thải khí nhà kính chủ yếu gián tiếp thông qua việc tiêu thụ điện năng (Phạm vi 2)."
+      },
+      {
+        "rank": 7,
+        "score": -8.8281,
+        "gri_code_retrieved": "GRI 302-1",
+        "doc_id": 373,
+        "text": "Tổng năng lượng tiêu thụ năm 2023 là 145.231.845 MJ và 2022 là 40.904.807MJ."
+      },
+      {
+        "rank": 8,
+        "score": -8.9141,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 513,
+        "text": "Tăng cường sử dụng năng lượng tái tạo."
+      },
+      {
+        "rank": 9,
+        "score": -8.9375,
+        "gri_code_retrieved": "GRI 301-2",
+        "doc_id": 421,
+        "text": "Báo cáo tỉ lệ phần trăm nguyên vật liệu được tái chế được sử dụng để sản xuất sản phẩm và dịch vụ chính của tổ chức Khí khô thương phẩm: 7,2 tỷ m3 Tỉ lệ: 98,3 % Khí là nguồn năng lượng sạch và ngày càng chiếm tỷ trọng lớn trong cơ cấu năng lượng sơ cấp của Việt Nam."
+      },
+      {
+        "rank": 10,
+        "score": -8.9609,
+        "gri_code_retrieved": "GRI 301-1",
+        "doc_id": 507,
+        "text": "Nguyên vật liệu và năng lượng là hai yếu tố quan trọng trong quá trình sản xuất kinh doanh của bất kỳ doanh nghiệp nào."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 302-4",
+    "query": "Doanh nghiệp có mô tả các sáng kiến tiết kiệm năng lượng và con số năng lượng đã cắt giảm được không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -5.3516,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 462,
+        "text": "Một số sáng kiến tiết kiệm năng lượng đã được triển khai vào năm 2023."
+      },
+      {
+        "rank": 2,
+        "score": -7.0078,
+        "gri_code_retrieved": "GRI 302-1",
+        "doc_id": 240,
+        "text": "lượng sử dụng thực tế Tỷ lệ tăng/giảm so với năm trước (%) Tổng lượng điện tiêu thụ KWh/năm 1.847.500 2.402.000 (5,83%) Trong đó: - Lượng điện mua ngoài KWh/năm 1.847.500 1.202.800 (5,83%) b) Năng lượng tiết kiệm được thông qua các sáng kiến sử dụng năng lượng hiệu quả."
+      },
+      {
+        "rank": 3,
+        "score": -7.25,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 113,
+        "text": "N ăm 2023 ghi nhận là năm bùng nổ sáng kiến ở PNJ khi triển khai Chương trình sáng kiến tiết kiệm năng lượng HÀNH ĐỘNG NHỎ - KẾT QUẢ TO Thống kế nhận được 42 ý tưởng tiết kiệm năng lượng mới trong đó 12 ý tưởng đã được triển khai thành công và nhiều ý tưởng khác được tiếp tục nghiên cứu, phát triển và đưa vào kế hoạch tiết kiệm năng lượng trong tương lai Như vậy trong năm 2023 số sáng kiến thực hiện được tăng gấp 4 lần so với năm 2022 ước tính tổng năng lượng tiết kiệm được 21.434 kw lượng điện năng tương đương giảm thiểu 17,24 tCO2 SỬ DỤNG NĂNG LƯỢNG HIỆU QUẢ KIỂM SOÁT NGUỒN NĂNG LƯỢNG CHUYỂN ĐỔI NĂNG LƯỢNG XANH Bên cạnh các cải tiến máy móc và lưu trình để tiết kiệm năng lượng tiêu thụ."
+      },
+      {
+        "rank": 4,
+        "score": -7.2617,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 423,
+        "text": "y Năng lượng tiết kiệm được thông qua các sáng kiến sử dụng năng lượng hiệu quả: chuyển dần các đèn chiếu sáng hiện hữu sang loại đèn tiết kiệm năng lượng."
+      },
+      {
+        "rank": 5,
+        "score": -7.3555,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 554,
+        "text": "Tất cả các hoạt động đều hướng đến sự phát triển bền vững của doanh nghiệp, giúp tăng năng suất, tiết kiệm nguyên nhiên liệu, tiết kiệm năng lượng, tăng hiệu quả kinh doanh và lợi nhuận, góp phần bảo vệ môi trường và lợi ích cộng đồng."
+      },
+      {
+        "rank": 6,
+        "score": -7.5586,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 6,
+        "text": "Liên tục cải tiến và tối ưu hóa sản xuất, tiết kiệm năng lượng đến năm 2025 tiết giảm được 5% so với định mức năm 2022."
+      },
+      {
+        "rank": 7,
+        "score": -7.6836,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 430,
+        "text": "Với nhiều sáng kiến hữu ích như cải tiến sản xuất, tiết kiệm nguyên, nhiên vật liệu, năng lượng, hằng năm PV GAS đã tiết kiệm được 829,647 GJ năng lượng."
+      },
+      {
+        "rank": 8,
+        "score": -7.8594,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 48,
+        "text": "Theo đó, Công ty đã đưa ra một số giải pháp kiểm soát và thực hiện tuân thủ theo Bộ Định mức Kinh tế Kỹ thuật của Công ty: luôn kiểm soát tốt về mặt tiêu hao hàng năm và tiết giảm năng lượng."
+      },
+      {
+        "rank": 9,
+        "score": -8.1797,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 424,
+        "text": "y Các báo cáo sáng kiến tiết kiệm năng lượng (cung cấp các sản phẩm và dịch vụ tiết kiệm năng lượng hoặc sử dụng năng lượng tái tạo); báo cáo kết quả của các sáng kiến này:."
+      },
+      {
+        "rank": 10,
+        "score": -8.2344,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 375,
+        "text": "Bên cạnh đó công ty vẫn thường xuyên N goài ra, công ty tiếp tục áp dụng các biện pháp đổi mới, sáng tạo tiết kiệm nhiên liệu như: Cài đặt cảm biến chuyển động cho đèn chiếu sáng khu vực giá phụ tùng tại kho phụ tùng giúp công nhân tiết kiệm được thời gian làm việc và điện năng khi không có nhu cầu sử dụng đến thì đèn sẽ chủ động tắt."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 303-3",
+    "query": "Báo cáo có bảng kê chi tiết tổng lượng nước rút ra từ các nguồn cụ thể (nước ngầm, nước mặt, nước máy) không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -6.9961,
+        "gri_code_retrieved": "GRI 303-4",
+        "doc_id": 406,
+        "text": "NƯỚC THẢI SINH HOẠT NƯỚC THẢI SẢN XUẤT NƯỚC MƯA MẶT TRÀN Bảng so sánh chất lượng nước thải 2022 - 2023 Bảng so sánh lượng nước sử dụng 2022 - 2023 96,000 94,000 92,000 90,000 88,000 86,000 84,000 82,000 80,000 78,000 CHẤT THẢI NGUY HẠI NƯỚC THẢI ĐVT TỔNG m3 25.756 30.387 NƯỚC ĐVT TỔNG m3 145.468 163.315."
+      },
+      {
+        "rank": 2,
+        "score": -7.4492,
+        "gri_code_retrieved": "GRI 303-5",
+        "doc_id": 367,
+        "text": "Tổng lượng nước sử dụng: 163.315 m³."
+      },
+      {
+        "rank": 3,
+        "score": -7.5078,
+        "gri_code_retrieved": "GRI 303-1",
+        "doc_id": 243,
+        "text": "Tiêu thụ nước: a) Nguồn cung cấp nước và lượng nước sử dụng."
+      },
+      {
+        "rank": 4,
+        "score": -7.7617,
+        "gri_code_retrieved": "GRI 303-4",
+        "doc_id": 366,
+        "text": "Tổng lượng nước thải phát sinh: 30.387 m³."
+      },
+      {
+        "rank": 5,
+        "score": -8.0625,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 346,
+        "text": "Toàn bộ lượng nước thải ra môi trường đều được xử lý sơ bộ và được thực hiện đo đạc định kỳ bởi đơn vị thứ 3, các kết quả kiểm tra đều phù hợp với quy định của các cơ quan chức năng và được lập thành báo cáo Công tác Bảo vệ Môi trường theo định kỳ như quy định của Pháp luật."
+      },
+      {
+        "rank": 6,
+        "score": -8.2578,
+        "gri_code_retrieved": "GRI 303-1",
+        "doc_id": 244,
+        "text": "lượng sử dụng thực tế Tỷ lệ tăng/giảm so với năm trước (%) Tổng lượng nước tiêu thụ m3/năm 23.000 22.369 -1,71% Trong đó: - Lượng nước sạch sử dụng m3/năm 23.000 22.369 -1,71% - Lượng nước mưa tận dụng m3/năm - Lượng nước thải tái sử dụng m3/năm."
+      },
+      {
+        "rank": 7,
+        "score": -8.375,
+        "gri_code_retrieved": "GRI 306-3",
+        "doc_id": 489,
+        "text": "Công ty con Lượng chất thải (Tấn) Tổng cộng Nguy hại Không nguy hại Khác MHT 11.932 8.127 1.517 2.288 27.405 6.364 21.041 - MML 25.414 24.372 24.213 23.708 MCH 31.143 30.995 55.291٢٣ 54.832 WCM 2.477 2.470 - 1.905 1.897 - Bảng 5 Lượng nước sử dụng tại các công ty con của Masan năm 2022 và 2023 Bảng 6 Chất thải phát sinh trong các công ty con của Masan năm 2022 và 2023 tiêu thụ nước hiện tại và phê duyệt các hoạt động tái chế nước có mục tiêu."
+      },
+      {
+        "rank": 8,
+        "score": -8.3828,
+        "gri_code_retrieved": "GRI 303-3",
+        "doc_id": 246,
+        "text": "b) Tỷ lệ phần trăm và tổng lượng nước tái chế và tái sử. #9  score=-8.4062  GRI=GRI 303-4 GRI 303-5  doc_id=27 NƯỚC TIÊU THỤ VÀ NƯỚC THẢI GRI Đối với các nhà máy sản xuất nói chung, Nhà máy Đạm Cà Mau nói riêng thì việc sử dụng nguồn nước là bắt buộc (nước cấp nồi hơi để sản xuất hơi nước, nước sông làm mát tuần hoàn hở làm mát qua hệ thống tháp cooling, nước fresh làm mát tuần hoàn kín,) phục vụ cho yêu cầu công nghệ sản xuất."
+      },
+      {
+        "rank": 9,
+        "score": -8.4062,
+        "gri_code_retrieved": "GRI 303-5",
+        "doc_id": 27,
+        "text": "NƯỚC TIÊU THỤ VÀ NƯỚC THẢI GRI Đối với các nhà máy sản xuất nói chung, Nhà máy Đạm Cà Mau nói riêng thì việc sử dụng nguồn nước là bắt buộc (nước cấp nồi hơi để sản xuất hơi nước, nước sông làm mát tuần hoàn hở làm mát qua hệ thống tháp cooling, nước fresh làm mát tuần hoàn kín,) phục vụ cho yêu cầu công nghệ sản xuất."
+      },
+      {
+        "rank": 10,
+        "score": -8.4141,
+        "gri_code_retrieved": "GRI 303-5",
+        "doc_id": 120,
+        "text": "Lượng nước trung bình trên sản phẩm giảm từ 16,3% xuống còn 13,67%."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 303-4",
+    "query": "Doanh nghiệp có công bố số liệu về tổng lượng nước xả thải và chất lượng nước xả không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -6.2305,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 23,
+        "text": "Điều này đòi hỏi Chúng tôi phải không ngừng cải tiến quy trình sản xuất và quản lý để đáp ứng tốt các yêu cầu về giảm phát thải và công khai những thông tin này."
+      },
+      {
+        "rank": 2,
+        "score": -6.8633,
+        "gri_code_retrieved": "GRI 303-4",
+        "doc_id": 331,
+        "text": "Toàn bộ lượng nước thải này đều được các nhà máy và đơn vị thành viên tổ chức xử lý trước khi xả thải vào hệ thống thu gom của địa phương hoặc khu công nghiệp. #3  score=-6.9375  GRI=GRI 305-1 GRI 305-2  doc_id=143 Theo đó, bên cạnh việc các mục tiêu phát triển bền vững (môi trường, xã hội và cộng đồng), các thông tin về phát thải khí nhà kính trực tiếp và gián tiếp đã được yêu cầu công bố trong báo cáo thường niên của các doanh nghiệp niêm yết."
+      },
+      {
+        "rank": 3,
+        "score": -6.9375,
+        "gri_code_retrieved": "GRI 305-1 GRI 305-2",
+        "doc_id": 143,
+        "text": "Theo đó, bên cạnh việc các mục tiêu phát triển bền vững (môi trường, xã hội và cộng đồng), các thông tin về phát thải khí nhà kính trực tiếp và gián tiếp đã được yêu cầu công bố trong báo cáo thường niên của các doanh nghiệp niêm yết."
+      },
+      {
+        "rank": 4,
+        "score": -7.0312,
+        "gri_code_retrieved": "GRI 303-4",
+        "doc_id": 30,
+        "text": "LƯỢNG NƯỚC KHAI THÁC VÀ XẢ THẢI Lượng nước phục vụ cho mục đích làm mát được sử dụng nhiều nhất, có nguồn từ nước sông, ít bị ô nhiễm bởi quá trình vận hành sản xuất, và luôn đảm bảo chất lượng khi đưa trở lại nguồn."
+      },
+      {
+        "rank": 5,
+        "score": -7.168,
+        "gri_code_retrieved": "GRI 303-4",
+        "doc_id": 366,
+        "text": "Tổng lượng nước thải phát sinh: 30.387 m³."
+      },
+      {
+        "rank": 6,
+        "score": -7.3398,
+        "gri_code_retrieved": "GRI 303-4",
+        "doc_id": 302,
+        "text": "Tiêu chuẩn áp dụng với nước thải:."
+      },
+      {
+        "rank": 7,
+        "score": -7.4766,
+        "gri_code_retrieved": "GRI 303-4",
+        "doc_id": 406,
+        "text": "NƯỚC THẢI SINH HOẠT NƯỚC THẢI SẢN XUẤT NƯỚC MƯA MẶT TRÀN Bảng so sánh chất lượng nước thải 2022 - 2023 Bảng so sánh lượng nước sử dụng 2022 - 2023 96,000 94,000 92,000 90,000 88,000 86,000 84,000 82,000 80,000 78,000 CHẤT THẢI NGUY HẠI NƯỚC THẢI ĐVT TỔNG m3 25.756 30.387 NƯỚC ĐVT TỔNG m3 145.468 163.315. #8  score=-7.8867  GRI=GRI 305-1, GRI 305-2  doc_id=446 Trong số các công ty con của chúng tôi, MHT và MCH đã báo cáo về lượng phát thải KNK trực tiếp và gián tiếp (Phạm vi 1-2) từ các nguồn phát thải chủ yếu."
+      },
+      {
+        "rank": 8,
+        "score": -7.8867,
+        "gri_code_retrieved": "GRI 305-1",
+        "doc_id": 446,
+        "text": "Trong số các công ty con của chúng tôi, MHT và MCH đã báo cáo về lượng phát thải KNK trực tiếp và gián tiếp (Phạm vi 1-2) từ các nguồn phát thải chủ yếu."
+      },
+      {
+        "rank": 9,
+        "score": -8.2891,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 346,
+        "text": "Toàn bộ lượng nước thải ra môi trường đều được xử lý sơ bộ và được thực hiện đo đạc định kỳ bởi đơn vị thứ 3, các kết quả kiểm tra đều phù hợp với quy định của các cơ quan chức năng và được lập thành báo cáo Công tác Bảo vệ Môi trường theo định kỳ như quy định của Pháp luật."
+      },
+      {
+        "rank": 10,
+        "score": -8.3438,
+        "gri_code_retrieved": "GRI 306-3",
+        "doc_id": 489,
+        "text": "Công ty con Lượng chất thải (Tấn) Tổng cộng Nguy hại Không nguy hại Khác MHT 11.932 8.127 1.517 2.288 27.405 6.364 21.041 - MML 25.414 24.372 24.213 23.708 MCH 31.143 30.995 55.291٢٣ 54.832 WCM 2.477 2.470 - 1.905 1.897 - Bảng 5 Lượng nước sử dụng tại các công ty con của Masan năm 2022 và 2023 Bảng 6 Chất thải phát sinh trong các công ty con của Masan năm 2022 và 2023 tiêu thụ nước hiện tại và phê duyệt các hoạt động tái chế nước có mục tiêu."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 303-5",
+    "query": "Báo cáo có xác định tổng lượng nước thực tế bị tiêu thụ (hao hụt) trong quá trình vận hành không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -7.4102,
+        "gri_code_retrieved": "GRI 303-5",
+        "doc_id": 120,
+        "text": "Lượng nước trung bình trên sản phẩm giảm từ 16,3% xuống còn 13,67%."
+      },
+      {
+        "rank": 2,
+        "score": -7.6367,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 346,
+        "text": "Toàn bộ lượng nước thải ra môi trường đều được xử lý sơ bộ và được thực hiện đo đạc định kỳ bởi đơn vị thứ 3, các kết quả kiểm tra đều phù hợp với quy định của các cơ quan chức năng và được lập thành báo cáo Công tác Bảo vệ Môi trường theo định kỳ như quy định của Pháp luật."
+      },
+      {
+        "rank": 3,
+        "score": -7.7148,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 361,
+        "text": "Trong năm 2023, Công ty không có vi phạm về các quy định Pháp luật về môi trường: Số lần bị phạt: 0 lần Số tiền bị phạt: 0 đồng GRI GRI GRI BÁO CÁO THƯỜNG NIÊN 2023 THÔNG TIN CHUNG CHIẾN LƯỢC PHÁT TRIỂN TÌNH HÌNH HOẠT ĐỘNG BÁO CÁO PHÁT TRIỂN BỀN VỮNG QUẢN TRỊ CÔNG TY BÁO CÁO TÀI CHÍNH."
+      },
+      {
+        "rank": 4,
+        "score": -7.7422,
+        "gri_code_retrieved": "GRI 303-5",
+        "doc_id": 367,
+        "text": "Tổng lượng nước sử dụng: 163.315 m³."
+      },
+      {
+        "rank": 5,
+        "score": -7.8398,
+        "gri_code_retrieved": "GRI 303-4",
+        "doc_id": 366,
+        "text": "Tổng lượng nước thải phát sinh: 30.387 m³."
+      },
+      {
+        "rank": 6,
+        "score": -8.125,
+        "gri_code_retrieved": "GRI 303-4",
+        "doc_id": 30,
+        "text": "LƯỢNG NƯỚC KHAI THÁC VÀ XẢ THẢI Lượng nước phục vụ cho mục đích làm mát được sử dụng nhiều nhất, có nguồn từ nước sông, ít bị ô nhiễm bởi quá trình vận hành sản xuất, và luôn đảm bảo chất lượng khi đưa trở lại nguồn."
+      },
+      {
+        "rank": 7,
+        "score": -8.2109,
+        "gri_code_retrieved": "GRI 303-1",
+        "doc_id": 243,
+        "text": "Tiêu thụ nước: a) Nguồn cung cấp nước và lượng nước sử dụng."
+      },
+      {
+        "rank": 8,
+        "score": -8.3203,
+        "gri_code_retrieved": "GRI 303-1",
+        "doc_id": 244,
+        "text": "lượng sử dụng thực tế Tỷ lệ tăng/giảm so với năm trước (%) Tổng lượng nước tiêu thụ m3/năm 23.000 22.369 -1,71% Trong đó: - Lượng nước sạch sử dụng m3/năm 23.000 22.369 -1,71% - Lượng nước mưa tận dụng m3/năm - Lượng nước thải tái sử dụng m3/năm."
+      },
+      {
+        "rank": 9,
+        "score": -8.5625,
+        "gri_code_retrieved": "GRI 303-4",
+        "doc_id": 406,
+        "text": "NƯỚC THẢI SINH HOẠT NƯỚC THẢI SẢN XUẤT NƯỚC MƯA MẶT TRÀN Bảng so sánh chất lượng nước thải 2022 - 2023 Bảng so sánh lượng nước sử dụng 2022 - 2023 96,000 94,000 92,000 90,000 88,000 86,000 84,000 82,000 80,000 78,000 CHẤT THẢI NGUY HẠI NƯỚC THẢI ĐVT TỔNG m3 25.756 30.387 NƯỚC ĐVT TỔNG m3 145.468 163.315."
+      },
+      {
+        "rank": 10,
+        "score": -8.6172,
+        "gri_code_retrieved": "GRI 303-4",
+        "doc_id": 251,
+        "text": "+ Đánh giá công tác vận hành (độ ổn đinh, độ đáp ứng yêu cầu), công suất xử lý thực tế là 40m3/ngày đêm; chất lượng nước thải trước và sau xử lý: đạt yêu cầu tiêu chuẩn Việt Nam."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 304-1",
+    "query": "Doanh nghiệp có xác nhận các địa điểm hoạt động có nằm trong hoặc giáp ranh khu vực bảo tồn thiên nhiên không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -7.668,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 361,
+        "text": "Trong năm 2023, Công ty không có vi phạm về các quy định Pháp luật về môi trường: Số lần bị phạt: 0 lần Số tiền bị phạt: 0 đồng GRI GRI GRI BÁO CÁO THƯỜNG NIÊN 2023 THÔNG TIN CHUNG CHIẾN LƯỢC PHÁT TRIỂN TÌNH HÌNH HOẠT ĐỘNG BÁO CÁO PHÁT TRIỂN BỀN VỮNG QUẢN TRỊ CÔNG TY BÁO CÁO TÀI CHÍNH."
+      },
+      {
+        "rank": 2,
+        "score": -7.9453,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 26,
+        "text": "Năm 2023, Công ty không có ghi nhận nào về việc vi phạm các quy định pháp luật về môi trường."
+      },
+      {
+        "rank": 3,
+        "score": -8.2969,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 522,
+        "text": "Năm 2023, Công ty không vi phạm các quy định và không bị xử phạt liên quan đến lĩnh vực môi trường."
+      },
+      {
+        "rank": 4,
+        "score": -8.7812,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 360,
+        "text": "Hàng quý/hàng năm, Công ty đều thực hiện quan trắc môi trường và báo cáo lên các cơ quan quản lý."
+      },
+      {
+        "rank": 5,
+        "score": -9.0156,
+        "gri_code_retrieved": "GRI 301 - 1",
+        "doc_id": 270,
+        "text": "Sử dụng nguyên vật liệu bền vững Tần suất xảy ra Điểm 1 Điểm 2 Điểm 3 Điểm 4 khoảng thời gian Có thể xảy ra trên 1 năm/lần Xảy ra từ hàng quý đến năm Xảy ra hàng tuần đến hàng tháng Xảy ra từ ngày đến tuần Mức độ tác động Mức độ ô nhiễm (S) Điểm 1 Điểm 2 Điểm 3 Điểm 4 Phạm vi tác động Rất nhỏ và không nổi bật Cục bộ Cục bộ và trong công ty Công ty và bên ngoài Nồng độ gây ô nhiễm so với tiêu chuẩn môi trường Dưới ngưỡng cho phép đến 1 lần 1 đến 1,5 lần 1,5 lần Sử dụng các loại tài nguyên thiên nhiên Dùng nguồn năng lượng sạch (gió, ánh sáng mặt trời) Sử dụng thổ nhưỡng, nước."
+      },
+      {
+        "rank": 6,
+        "score": -9.0391,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 393,
+        "text": "v đều nằm trong giới hạn cho phép theo tiêu chuẩn hiện hành của Việt Nam về môi trường."
+      },
+      {
+        "rank": 7,
+        "score": -9.1328,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 554,
+        "text": "Tất cả các hoạt động đều hướng đến sự phát triển bền vững của doanh nghiệp, giúp tăng năng suất, tiết kiệm nguyên nhiên liệu, tiết kiệm năng lượng, tăng hiệu quả kinh doanh và lợi nhuận, góp phần bảo vệ môi trường và lợi ích cộng đồng."
+      },
+      {
+        "rank": 8,
+        "score": -9.1562,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 272,
+        "text": "Tài nguyên hữu hạn Sử dụng, khai thác và làm ô nhiễm các nguồn tài nguyên Phàn nàn của các bên liên quan Không Có phản ánh Khiếu nại Khiếu nại Vi phạm pháp luật và các yêu cầu khác Không Nguy cơ vi phạm Có dấu hiệu vi phạm Vi phạm Khả năng kiểm soát Đã được kiểm soát Có thể kiểm soát nội bộ Khó kiểm soát nội bộ Không kiểm soát đuợc Mức độ Điểm cộng PL 63/02 BH/SĐ: 09/01/17 GMP PIC/S, GMP EU, GACP GMP WHO, GMP KHÁC ISO9001, ISO14001, OHSAS, ISO22000, HACCP, GDP, GSP +0,5 +0,3 +0,1 Khả năng gây ra tác động bất lợi Tần suất xảy ra được đánh giá trên khoảng thời gian xảy ra sự cố."
+      },
+      {
+        "rank": 9,
+        "score": -9.6406,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 440,
+        "text": "Từ đó, mỗi mảng kinh doanh/công ty con có trách nhiệm thực hiện những hành động cụ thể phù hợp với ngành để quản lý rủi ro khí hậu và khử carbon."
+      },
+      {
+        "rank": 10,
+        "score": -10.1250,
+        "gri_code_retrieved": "GRI 306-5",
+        "doc_id": 269,
+        "text": "Chất thải rắn, chất thải sinh hoạt, chất thải nguy hại Tài nguyên thiên nhiên, nước thải Ứng với mỗi khía cạnh là các biện pháp quản lý nhằm hạn chế sự tác động tới môi trường Tác động đối với môi trường gắn với mỗi khía cạnh môi trường được đánh giá trên 2 mặt: Công ty cổ phần Traphaco tiếp tục duy trì tiêu chí Tiêu chuẩn lựa chọn cạnh tranh nhà cung ứng trong đó thể hiện rõ việc công ty khuyến khích các nhà cung ứng áp dụng hệ thống quản lý môi trường, an toàn, đảm báo các nhà cung ứng cùng đi trên con đường phát triển bền vững vì cộng đồng."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 304-4",
+    "query": "Báo cáo có danh lục các loài động thực vật nằm trong danh sách đỏ bị ảnh hưởng bởi hoạt động của công ty không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -6.918,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 361,
+        "text": "Trong năm 2023, Công ty không có vi phạm về các quy định Pháp luật về môi trường: Số lần bị phạt: 0 lần Số tiền bị phạt: 0 đồng GRI GRI GRI BÁO CÁO THƯỜNG NIÊN 2023 THÔNG TIN CHUNG CHIẾN LƯỢC PHÁT TRIỂN TÌNH HÌNH HOẠT ĐỘNG BÁO CÁO PHÁT TRIỂN BỀN VỮNG QUẢN TRỊ CÔNG TY BÁO CÁO TÀI CHÍNH."
+      },
+      {
+        "rank": 2,
+        "score": -9.3281,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 360,
+        "text": "Hàng quý/hàng năm, Công ty đều thực hiện quan trắc môi trường và báo cáo lên các cơ quan quản lý."
+      },
+      {
+        "rank": 3,
+        "score": -9.8906,
+        "gri_code_retrieved": "GRI 303-5",
+        "doc_id": 24,
+        "text": "Nước tiêu thụ và nước thải Việc quản lý nước tiêu thụ và nước thải không hiệu quả có thể gây ra rủi ro cho hoạt động của Công ty, chẳng hạn như sự gián đoạn trong chuỗi cung ứng hoặc thiệt hại về danh tiếng do sự cố môi trường."
+      },
+      {
+        "rank": 4,
+        "score": -10.0547,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 336,
+        "text": "Ngoài ra, hệ thống kiểm soát chất lượng đạt tiêu chuẩn ISO cũng như các tiêu chuẩn về an toàn, sức khỏe, môi trường và chiến lược về trách nhiệm xã hội của doanh nghiệp (CSR) cũng đặc biệt được chú trọng, hỗ trợ tích cực cho hoạt động kiểm soát của Công ty."
+      },
+      {
+        "rank": 5,
+        "score": -10.5703,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 83,
+        "text": "BÁO CÁO PHÁT TRIỂN BỀN VỮNG GIA TĂNG NỘI LỰC VƯỢT QUA THÁCH THỨC KHẲNG ĐỊNH VỊ THẾ NÂNG TẦM VƯƠN CAO CẢI TIẾN KHÔNG NGỪNG CHUYỂN ĐỔI NHIÊN LIỆU SẢN XUẤT CẢI TIẾN KHÔNG NGỪNG CÁC CHƯƠNG TRÌNH NHẰM GÓP PHẦN GIẢM PHÁT THẢI KHÍ NHÀ KÍNH CÙNG VỚI ĐÓ"
+      },
+      {
+        "rank": 6,
+        "score": -10.9141,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 357,
+        "text": "Tuân thủ về môi trường Là doanh nghiệp với định hướng sản xuất xanh, BMP luôn nỗ lực nhằm hạn chế ảnh hưởng tới môi trường trong quá trình hoạt động sản xuất kinh doanh của doanh nghiệp."
+      },
+      {
+        "rank": 7,
+        "score": -11.0,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 272,
+        "text": "Tài nguyên hữu hạn Sử dụng, khai thác và làm ô nhiễm các nguồn tài nguyên Phàn nàn của các bên liên quan Không Có phản ánh Khiếu nại Khiếu nại Vi phạm pháp luật và các yêu cầu khác Không Nguy cơ vi phạm Có dấu hiệu vi phạm Vi phạm Khả năng kiểm soát Đã được kiểm soát Có thể kiểm soát nội bộ Khó kiểm soát nội bộ Không kiểm soát đuợc Mức độ Điểm cộng PL 63/02 BH/SĐ: 09/01/17 GMP PIC/S, GMP EU, GACP GMP WHO, GMP KHÁC ISO9001, ISO14001, OHSAS, ISO22000, HACCP, GDP, GSP +0,5 +0,3 +0,1 Khả năng gây ra tác động bất lợi Tần suất xảy ra được đánh giá trên khoảng thời gian xảy ra sự cố."
+      },
+      {
+        "rank": 8,
+        "score": -11.0156,
+        "gri_code_retrieved": "GRI 301-1",
+        "doc_id": 536,
+        "text": "CHƯƠNG 6: PHÁT TRIỂN BỀN VỮNG VỀ QUẢN LÝ NGUỒN NGUYÊN VẬT LIỆU NVL chính Năm 2022 Năm 2023 Nhận xét Malt (kg) 16.314.317 14.619.640 Năm 2023 giảm 10,4% so với năm 2022 Gạo (kg) 10.054.610 10.058.231 Năm 2023 tăng 0,04% so với năm 2022 Đường (kg) 2.103.300 1.414.796 Năm 2023 giảm 32,7% so với năm 2022 Hoa Hublon (kg) 24.293,85 22.864,8 Năm 2023 giảm 5,9% so với năm 2022 Lượng NVL chính được sử dụng để sản xuất các sản phẩm chính của 2 nhà máy Mê Linh và Hoàng Hoa Thám của HABECO giảm do tổng sản lượng thành phẩm sản xuất giảm 6,74% so với năm 2022 cụ thể như sau: Tỉ lệ NVL tái chế được sử dụng để sản xuất từ sản phẩm chính, dịch vụ chính của HABECO năm 2023 là 22,49% giảm 0,13% so với năm."
+      },
+      {
+        "rank": 9,
+        "score": -11.0859,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 26,
+        "text": "Năm 2023, Công ty không có ghi nhận nào về việc vi phạm các quy định pháp luật về môi trường."
+      },
+      {
+        "rank": 10,
+        "score": -11.1406,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 386,
+        "text": "N goài ra, bất kỳ ngành công nghiệp sản xuất nào cũng phát sinh bụi trong quá trình hoạt động vì vậy, để thu gom gom bụi từ quá trình sản xuất, công ty đã lắp đặt hệ thống lọc trong phòng kín để thu hồi bụi không bị phát tán ra môi trường."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 305-1",
+    "query": "Báo cáo có công bố con số phát thải khí nhà kính trực tiếp (Scope 1) kèm đơn vị CO2 không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -3.3145,
+        "gri_code_retrieved": "GRI 305-1 GRI 305-2",
+        "doc_id": 143,
+        "text": "Theo đó, bên cạnh việc các mục tiêu phát triển bền vững (môi trường, xã hội và cộng đồng), các thông tin về phát thải khí nhà kính trực tiếp và gián tiếp đã được yêu cầu công bố trong báo cáo thường niên của các doanh nghiệp niêm yết."
+      },
+      {
+        "rank": 2,
+        "score": -3.3750,
+        "gri_code_retrieved": "GRI 305-1",
+        "doc_id": 447,
+        "text": "Năm 2023, tổng phát thải Phạm vi 1 và Phạm vi 2 của MHT là 171.704 tấn CO2e, trong khi đó, con số này của MCH là 376.029 tấn CO2e."
+      },
+      {
+        "rank": 3,
+        "score": -4.7305,
+        "gri_code_retrieved": "GRI 305-1",
+        "doc_id": 442,
+        "text": "Tính toán, báo cáo lượng phát thải khí nhà kính Phạm vi 1 & 2 và mức giảm phát thải."
+      },
+      {
+        "rank": 4,
+        "score": -5.7891,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 83,
+        "text": "BÁO CÁO PHÁT TRIỂN BỀN VỮNG GIA TĂNG NỘI LỰC VƯỢT QUA THÁCH THỨC KHẲNG ĐỊNH VỊ THẾ NÂNG TẦM VƯƠN CAO CẢI TIẾN KHÔNG NGỪNG CHUYỂN ĐỔI NHIÊN LIỆU SẢN XUẤT CẢI TIẾN KHÔNG NGỪNG CÁC CHƯƠNG TRÌNH NHẰM GÓP PHẦN GIẢM PHÁT THẢI KHÍ NHÀ KÍNH CÙNG VỚI ĐÓ #5  score=-6.3438  GRI=GRI 305-1, GRI 305-2  doc_id=446 Trong số các công ty con của chúng tôi, MHT và MCH đã báo cáo về lượng phát thải KNK trực tiếp và gián tiếp (Phạm vi 1-2) từ các nguồn phát thải chủ yếu."
+      },
+      {
+        "rank": 5,
+        "score": -6.3438,
+        "gri_code_retrieved": "GRI 305-1",
+        "doc_id": 446,
+        "text": "Trong số các công ty con của chúng tôi, MHT và MCH đã báo cáo về lượng phát thải KNK trực tiếp và gián tiếp (Phạm vi 1-2) từ các nguồn phát thải chủ yếu."
+      },
+      {
+        "rank": 6,
+        "score": -6.5508,
+        "gri_code_retrieved": "GRI 305-1",
+        "doc_id": 40,
+        "text": "Phát thải trực tiếp (1+ 2) tấn CO2/năm 380.996,82 392.803,5 Tăng 3,1% 1."
+      },
+      {
+        "rank": 7,
+        "score": -6.6328,
+        "gri_code_retrieved": "GRI 305-3",
+        "doc_id": 76,
+        "text": "MỞ RỘNG kiểm kê phát thải nhà kính đến 100% đơn vị từ trụ sở chính, văn phòng các chi nhánh và hệ thống cửa hàng khắp cả nước GIA TĂNG NỘI LỰC VƯỢT QUA THÁCH THỨC KHẲNG ĐỊNH VỊ THẾ NÂNG TẦM VƯƠN CAO BÁO CÁO PHÁT TRIỂN BỀN VỮNG KHÍ NHÀ KÍNH XÁC ĐỊNH PHẠM VI LỰA CHỌN VÀ THIẾT LẬP CƠ SỞ THỰC HIỆN KIỂM KÊ BÁO CÁO QUẢN LÝ CHẤT LƯỢNG THẨM ĐỊNH CÁC BƯỚC KIỂM KÊ VÀ BÁO CÁO PHÁT THẢI KHÍ NHÀ KÍNH TIÊU CHUẨN KIỂM KÊ VÀ BÁO CÁO KHÍ NHÀ KÍNH Nguồn: Sổ tay hướng dẫn báo cáo phát thải khí nhà kính."
+      },
+      {
+        "rank": 8,
+        "score": -6.7031,
+        "gri_code_retrieved": "GRI 305-4",
+        "doc_id": 82,
+        "text": "827,08 3.831,77 2 0 2 2 tấn CO2 tấn CO2 / năm 3.009.92 2 0 2 3 tấn CO2 GIẢM TỔNG LƯỢNG PHÁT THẢI 3,4% 1,01 2 0 2 2 tấn CO2 0,98 2 0 2 3 tấn CO2 GIẢM TRUNG BÌNH PHÁT THẢI NHÀ KÍNH / 1000 SẢN PHẨM KHÍ NHÀ KÍNH CO2 phát thải (tấn/năm)."
+      },
+      {
+        "rank": 9,
+        "score": -6.8672,
+        "gri_code_retrieved": "GRI 305-4",
+        "doc_id": 80,
+        "text": "Tính trung bình lượng phát thải nhà kính/1000 sản phẩm giảm từ: 1,01 tấn CO2 xuống 0,98 tấn CO2 tương đương 3,4%, (không bao gồm lượng khí nhà kính phát sinh do quá trình cải tiến mô hình sản xuất, R&D, đào tạo)."
+      },
+      {
+        "rank": 10,
+        "score": -6.9570,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 361,
+        "text": "Trong năm 2023, Công ty không có vi phạm về các quy định Pháp luật về môi trường: Số lần bị phạt: 0 lần Số tiền bị phạt: 0 đồng GRI GRI GRI BÁO CÁO THƯỜNG NIÊN 2023 THÔNG TIN CHUNG CHIẾN LƯỢC PHÁT TRIỂN TÌNH HÌNH HOẠT ĐỘNG BÁO CÁO PHÁT TRIỂN BỀN VỮNG QUẢN TRỊ CÔNG TY BÁO CÁO TÀI CHÍNH."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 305-2",
+    "query": "Báo cáo có công bố con số phát thải gián tiếp từ điện thu mua (Scope 2) không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -2.7285,
+        "gri_code_retrieved": "GRI 305-2",
+        "doc_id": 446,
+        "text": "Trong số các công ty con của chúng tôi, MHT và MCH đã báo cáo về lượng phát thải KNK trực tiếp và gián tiếp (Phạm vi 1-2) từ các nguồn phát thải chủ yếu."
+      },
+      {
+        "rank": 2,
+        "score": -2.7773,
+        "gri_code_retrieved": "GRI 305-2",
+        "doc_id": 436,
+        "text": "Phát thải Phạm vi 2 là phát thải gián tiếp phát sinh từquá trình sửdụng năng lượng đã mua."
+      },
+      {
+        "rank": 3,
+        "score": -2.832,
+        "gri_code_retrieved": "GRI 305 - 2",
+        "doc_id": 351,
+        "text": "HIỆU QUẢ HOẠT ĐỘNG VỀ MÔI TRƯỜNG (GRI 300 - tiếp theo) Hiệu quả hoạt động của Hiệu quả hoạt động của Nhựa Bình Minh tại các lĩnh vực Nhựa Bình Minh tại các lĩnh vực trọng yếu năm 2023 trọng yếu năm 2023 (tiếp theo) (tiếp theo) Phát thải Lượng phát thải khí nhà kính chủ yếu gián tiếp thông qua việc tiêu thụ điện năng (Phạm vi 2). #4  score=-4.0352  GRI=GRI 305-1 GRI 305-2  doc_id=143 Theo đó, bên cạnh việc các mục tiêu phát triển bền vững (môi trường, xã hội và cộng đồng), các thông tin về phát thải khí nhà kính trực tiếp và gián tiếp đã được yêu cầu công bố trong báo cáo thường niên của các doanh nghiệp niêm yết."
+      },
+      {
+        "rank": 4,
+        "score": -4.0352,
+        "gri_code_retrieved": "GRI305-1 GRI 305-2",
+        "doc_id": 143,
+        "text": "Theo đó, bên cạnh việc các mục tiêu phát triển bền vững (môi trường, xã hội và cộng đồng), các thông tin về phát thải khí nhà kính trực tiếp và gián tiếp đã được yêu cầu công bố trong báo cáo thường niên của các doanh nghiệp niêm yết."
+      },
+      {
+        "rank": 5,
+        "score": -5.4922,
+        "gri_code_retrieved": "GRI 305-1",
+        "doc_id": 442,
+        "text": "Tính toán, báo cáo lượng phát thải khí nhà kính Phạm vi 1 & 2 và mức giảm phát thải. #6  score=-5.8555  GRI=GRI 305-1, GRI 305-2  doc_id=447 Năm 2023, tổng phát thải Phạm vi 1 và Phạm vi 2 của MHT là 171.704 tấn CO2e, trong khi đó, con số này của MCH là 376.029 tấn CO2e."
+      },
+      {
+        "rank": 6,
+        "score": -5.8555,
+        "gri_code_retrieved": "GRI 305-2",
+        "doc_id": 447,
+        "text": "Năm 2023, tổng phát thải Phạm vi 1 và Phạm vi 2 của MHT là 171.704 tấn CO2e, trong khi đó, con số này của MCH là 376.029 tấn CO2e."
+      },
+      {
+        "rank": 7,
+        "score": -6.5312,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 361,
+        "text": "Trong năm 2023, Công ty không có vi phạm về các quy định Pháp luật về môi trường: Số lần bị phạt: 0 lần Số tiền bị phạt: 0 đồng GRI GRI GRI BÁO CÁO THƯỜNG NIÊN 2023 THÔNG TIN CHUNG CHIẾN LƯỢC PHÁT TRIỂN TÌNH HÌNH HOẠT ĐỘNG BÁO CÁO PHÁT TRIỂN BỀN VỮNG QUẢN TRỊ CÔNG TY BÁO CÁO TÀI CHÍNH."
+      },
+      {
+        "rank": 8,
+        "score": -7.2734,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 83,
+        "text": "BÁO CÁO PHÁT TRIỂN BỀN VỮNG GIA TĂNG NỘI LỰC VƯỢT QUA THÁCH THỨC KHẲNG ĐỊNH VỊ THẾ NÂNG TẦM VƯƠN CAO CẢI TIẾN KHÔNG NGỪNG CHUYỂN ĐỔI NHIÊN LIỆU SẢN XUẤT CẢI TIẾN KHÔNG NGỪNG CÁC CHƯƠNG TRÌNH NHẰM GÓP PHẦN GIẢM PHÁT THẢI KHÍ NHÀ KÍNH CÙNG VỚI ĐÓ"
+      },
+      {
+        "rank": 9,
+        "score": -7.6797,
+        "gri_code_retrieved": "GRI 302-3",
+        "doc_id": 108,
+        "text": "GIA TĂNG NỘI LỰC VƯỢT QUA THÁCH THỨC KHẲNG ĐỊNH VỊ THẾ NÂNG TẦM VƯƠN CAO BÁO CÁO PHÁT TRIỂN BỀN VỮNG NĂNG LƯỢNG NĂM THỐNG KÊ Sản xuất Cải tiến mô hình sản xuất, R&D, đào tạo Điện (Kwh) 2.415.948 2.793.056 4.476.578 3.423,646 670.069 Bình quân (kwh/1 sp) 1,42 1,20 1,18 1,1 0,21 Gas (kg) 3.735 3.375 5.172 4.095 Bình quân (kg / 1000 sp) 1,91 1,45 1,36 1,33 Xăng/ Dầu (lít) 15.848 16.254 26.123 24.443 Bình quân (lít/ 1000 sp) 8,12 6,96 6,87 7,92."
+      },
+      {
+        "rank": 10,
+        "score": -7.8281,
+        "gri_code_retrieved": "GRI 305-7",
+        "doc_id": 157,
+        "text": "Khí thải từ máy phát điện dự phòng;."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 305-3",
+    "query": "Doanh nghiệp có công bố các hạng mục phát thải gián tiếp khác (Scope 3) trong chuỗi cung ứng không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -4.6250,
+        "gri_code_retrieved": "GRI 305-1 GRI 305-2",
+        "doc_id": 143,
+        "text": "Theo đó, bên cạnh việc các mục tiêu phát triển bền vững (môi trường, xã hội và cộng đồng), các thông tin về phát thải khí nhà kính trực tiếp và gián tiếp đã được yêu cầu công bố trong báo cáo thường niên của các doanh nghiệp niêm yết."
+      },
+      {
+        "rank": 2,
+        "score": -6.1133,
+        "gri_code_retrieved": "GRI 303-5",
+        "doc_id": 24,
+        "text": "Nước tiêu thụ và nước thải Việc quản lý nước tiêu thụ và nước thải không hiệu quả có thể gây ra rủi ro cho hoạt động của Công ty, chẳng hạn như sự gián đoạn trong chuỗi cung ứng hoặc thiệt hại về danh tiếng do sự cố môi trường."
+      },
+      {
+        "rank": 3,
+        "score": -6.1914,
+        "gri_code_retrieved": "GRI 305-7",
+        "doc_id": 268,
+        "text": "Các khía cạnh môi trường trong chuỗi cung ứng Ô nhiễm môi trường không khí, bụi, tiếng ồn."
+      },
+      {
+        "rank": 4,
+        "score": -6.9688,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 412,
+        "text": "Hiện tại, Nhựa Bình Minh chú trọng xây dựng chiến lược phát triển bền vững tập trung vào 3 định hướng chính: Đẩy mạnh các hoạt động phát triển bền vững trong toàn bộ chuỗi cung ứng Giảm phát thải khí nhà kính, hướng tới mục tiêu trung hòa carbon vào năm 2050 và tăng tỷ lệ sử dụng năng lượng tái tạo."
+      },
+      {
+        "rank": 5,
+        "score": -7.0977,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 23,
+        "text": "Điều này đòi hỏi Chúng tôi phải không ngừng cải tiến quy trình sản xuất và quản lý để đáp ứng tốt các yêu cầu về giảm phát thải và công khai những thông tin này."
+      },
+      {
+        "rank": 6,
+        "score": -7.3828,
+        "gri_code_retrieved": "GRI 305 - 2",
+        "doc_id": 351,
+        "text": "HIỆU QUẢ HOẠT ĐỘNG VỀ MÔI TRƯỜNG (GRI 300 - tiếp theo) Hiệu quả hoạt động của Hiệu quả hoạt động của Nhựa Bình Minh tại các lĩnh vực Nhựa Bình Minh tại các lĩnh vực trọng yếu năm 2023 trọng yếu năm 2023 (tiếp theo) (tiếp theo) Phát thải Lượng phát thải khí nhà kính chủ yếu gián tiếp thông qua việc tiêu thụ điện năng (Phạm vi 2)."
+      },
+      {
+        "rank": 7,
+        "score": -7.5117,
+        "gri_code_retrieved": "GRI 306-3",
+        "doc_id": 492,
+        "text": "Trong các lĩnh vực kinh doanh của mình, chúng tôi quản lý nhiều loại chất thải khác nhau, tập trung giảm lượng chất thải phát sinh, tăng cường tái chế và đảm bảo tuân thủ quy trình xử lý. #8  score=-7.5352  GRI=GRI 305-1, GRI 305-2  doc_id=446 Trong số các công ty con của chúng tôi, MHT và MCH đã báo cáo về lượng phát thải KNK trực tiếp và gián tiếp (Phạm vi 1-2) từ các nguồn phát thải chủ yếu."
+      },
+      {
+        "rank": 8,
+        "score": -7.5352,
+        "gri_code_retrieved": "GRI 305-1",
+        "doc_id": 446,
+        "text": "Trong số các công ty con của chúng tôi, MHT và MCH đã báo cáo về lượng phát thải KNK trực tiếp và gián tiếp (Phạm vi 1-2) từ các nguồn phát thải chủ yếu."
+      },
+      {
+        "rank": 9,
+        "score": -7.8672,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 56,
+        "text": "Sản phẩm này vừa góp phần giảm phát thải trực tiếp, vừa giúp Chúng tôi tạo ra sản phẩm mới đồng thời có thể mở rộng hoạt động của Công ty trong chuỗi giá trị mới."
+      },
+      {
+        "rank": 10,
+        "score": -8.4766,
+        "gri_code_retrieved": "GRI 305-2",
+        "doc_id": 436,
+        "text": "Phát thải Phạm vi 2 là phát thải gián tiếp phát sinh từquá trình sửdụng năng lượng đã mua."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 305-4",
+    "query": "Báo cáo có cung cấp chỉ số cường độ phát thải khí nhà kính (phát thải/doanh thu hoặc sản phẩm) không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -5.3516,
+        "gri_code_retrieved": "GRI 305-1 GRI 305-2",
+        "doc_id": 143,
+        "text": "Theo đó, bên cạnh việc các mục tiêu phát triển bền vững (môi trường, xã hội và cộng đồng), các thông tin về phát thải khí nhà kính trực tiếp và gián tiếp đã được yêu cầu công bố trong báo cáo thường niên của các doanh nghiệp niêm yết."
+      },
+      {
+        "rank": 2,
+        "score": -5.5352,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 361,
+        "text": "Trong năm 2023, Công ty không có vi phạm về các quy định Pháp luật về môi trường: Số lần bị phạt: 0 lần Số tiền bị phạt: 0 đồng GRI GRI GRI BÁO CÁO THƯỜNG NIÊN 2023 THÔNG TIN CHUNG CHIẾN LƯỢC PHÁT TRIỂN TÌNH HÌNH HOẠT ĐỘNG BÁO CÁO PHÁT TRIỂN BỀN VỮNG QUẢN TRỊ CÔNG TY BÁO CÁO TÀI CHÍNH."
+      },
+      {
+        "rank": 3,
+        "score": -5.75,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 77,
+        "text": "BÁO CÁO PHÁT TRIỂN BỀN VỮNG GIA TĂNG NỘI LỰC VƯỢT QUA THÁCH THỨC KHẲNG ĐỊNH VỊ THẾ NÂNG TẦM VƯƠN CAO KẾT QUẢ KIỂM KÊ KHÍ NHÀ KÍNH TẠI VĂN PHÒNG, CHI NHÁNH VÀ CỬA HÀNG CỦA PNJ Năm 2023 đánh dấu năm PNJ mở rộng tối đa phạm vi kiểm kê khí nhà kính nhằm kiểm soát toàn diện chỉ số phát thải và xây dựng chiến lược giảm phát thải lâu dài."
+      },
+      {
+        "rank": 4,
+        "score": -5.7891,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 83,
+        "text": "BÁO CÁO PHÁT TRIỂN BỀN VỮNG GIA TĂNG NỘI LỰC VƯỢT QUA THÁCH THỨC KHẲNG ĐỊNH VỊ THẾ NÂNG TẦM VƯƠN CAO CẢI TIẾN KHÔNG NGỪNG CHUYỂN ĐỔI NHIÊN LIỆU SẢN XUẤT CẢI TIẾN KHÔNG NGỪNG CÁC CHƯƠNG TRÌNH NHẰM GÓP PHẦN GIẢM PHÁT THẢI KHÍ NHÀ KÍNH CÙNG VỚI ĐÓ"
+      },
+      {
+        "rank": 5,
+        "score": -6.3125,
+        "gri_code_retrieved": "GRI 302-3",
+        "doc_id": 108,
+        "text": "GIA TĂNG NỘI LỰC VƯỢT QUA THÁCH THỨC KHẲNG ĐỊNH VỊ THẾ NÂNG TẦM VƯƠN CAO BÁO CÁO PHÁT TRIỂN BỀN VỮNG NĂNG LƯỢNG NĂM THỐNG KÊ Sản xuất Cải tiến mô hình sản xuất, R&D, đào tạo Điện (Kwh) 2.415.948 2.793.056 4.476.578 3.423,646 670.069 Bình quân (kwh/1 sp) 1,42 1,20 1,18 1,1 0,21 Gas (kg) 3.735 3.375 5.172 4.095 Bình quân (kg / 1000 sp) 1,91 1,45 1,36 1,33 Xăng/ Dầu (lít) 15.848 16.254 26.123 24.443 Bình quân (lít/ 1000 sp) 8,12 6,96 6,87 7,92."
+      },
+      {
+        "rank": 6,
+        "score": -6.3242,
+        "gri_code_retrieved": "GRI 305-1",
+        "doc_id": 442,
+        "text": "Tính toán, báo cáo lượng phát thải khí nhà kính Phạm vi 1 & 2 và mức giảm phát thải."
+      },
+      {
+        "rank": 7,
+        "score": -7.2695,
+        "gri_code_retrieved": "GRI 305-2",
+        "doc_id": 41,
+        "text": "Phát thải gián tiếp tấn CO2/năm 120.398,7 122.831,9 Tăng 2,02% Điện tiêu thụ tấn CO2/năm 120.398,7 122.831,9 Theo tính toán hiện tại, năm 2023 tổng lượng phát thải tăng 2,84% nhưng cường độ phát thải/ tấn sản phẩm sản xuất giảm 0,56% cho thấy hiệu quả của các cải tiến và giải pháp giảm phát thải tại Nhà máy Đạm Cà Mau."
+      },
+      {
+        "rank": 8,
+        "score": -7.4961,
+        "gri_code_retrieved": "GRI 305-3",
+        "doc_id": 76,
+        "text": "MỞ RỘNG kiểm kê phát thải nhà kính đến 100% đơn vị từ trụ sở chính, văn phòng các chi nhánh và hệ thống cửa hàng khắp cả nước GIA TĂNG NỘI LỰC VƯỢT QUA THÁCH THỨC KHẲNG ĐỊNH VỊ THẾ NÂNG TẦM VƯƠN CAO BÁO CÁO PHÁT TRIỂN BỀN VỮNG KHÍ NHÀ KÍNH XÁC ĐỊNH PHẠM VI LỰA CHỌN VÀ THIẾT LẬP CƠ SỞ THỰC HIỆN KIỂM KÊ BÁO CÁO QUẢN LÝ CHẤT LƯỢNG THẨM ĐỊNH CÁC BƯỚC KIỂM KÊ VÀ BÁO CÁO PHÁT THẢI KHÍ NHÀ KÍNH TIÊU CHUẨN KIỂM KÊ VÀ BÁO CÁO KHÍ NHÀ KÍNH Nguồn: Sổ tay hướng dẫn báo cáo phát thải khí nhà kính."
+      },
+      {
+        "rank": 9,
+        "score": -7.5391,
+        "gri_code_retrieved": "GRI 305-4",
+        "doc_id": 82,
+        "text": "827,08 3.831,77 2 0 2 2 tấn CO2 tấn CO2 / năm 3.009.92 2 0 2 3 tấn CO2 GIẢM TỔNG LƯỢNG PHÁT THẢI 3,4% 1,01 2 0 2 2 tấn CO2 0,98 2 0 2 3 tấn CO2 GIẢM TRUNG BÌNH PHÁT THẢI NHÀ KÍNH / 1000 SẢN PHẨM KHÍ NHÀ KÍNH CO2 phát thải (tấn/năm)."
+      },
+      {
+        "rank": 10,
+        "score": -7.6328,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 78,
+        "text": "Các chỉ số phát thải được xem xét và đánh giá toàn diện nhằm tìm kiếm các sáng kiến giảm phát thải hiệu quả, qua đó triển khai các chiến lược giảm phát thải theo giai đoạn cụ thể."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 305-5",
+    "query": "Doanh nghiệp có số liệu chứng minh lượng phát thải đã cắt giảm được nhờ các dự án cụ thể không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -5.3984,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 72,
+        "text": "Chúng tôi cam kết giảm phát thải nhà kính theo lộ trình quốc gia thông qua việc minh bạch kiểm kê phát thải khí nhà kính trong hoạt động kinh doanh, đồng thời triển khai các dự án cắt giảm phát thải khí nhà kính."
+      },
+      {
+        "rank": 2,
+        "score": -6.9375,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 46,
+        "text": "Điều này cho thấy các dự án, cải tiến cải tạo góp phần quan trọng cho việc giảm tiêu hao, giảm phát thải CO2."
+      },
+      {
+        "rank": 3,
+        "score": -6.9961,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 79,
+        "text": "Tổng lượng phát thải đã giảm 827,08 tấn CO2/năm, từ 3.831,77 tấn CO2 năm 2022 xuống 3.009,92 tấn CO2 năm 2023."
+      },
+      {
+        "rank": 4,
+        "score": -8.5312,
+        "gri_code_retrieved": "GRI 306-3",
+        "doc_id": 388,
+        "text": "N ăm 2023, rác thải sinh hoạt đã giảm được hơn 55% so với năm 2022 nhờ việc giảm thiểu rác thải (nilon, nhựa, v."
+      },
+      {
+        "rank": 5,
+        "score": -8.6484,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 361,
+        "text": "Trong năm 2023, Công ty không có vi phạm về các quy định Pháp luật về môi trường: Số lần bị phạt: 0 lần Số tiền bị phạt: 0 đồng GRI GRI GRI BÁO CÁO THƯỜNG NIÊN 2023 THÔNG TIN CHUNG CHIẾN LƯỢC PHÁT TRIỂN TÌNH HÌNH HOẠT ĐỘNG BÁO CÁO PHÁT TRIỂN BỀN VỮNG QUẢN TRỊ CÔNG TY BÁO CÁO TÀI CHÍNH."
+      },
+      {
+        "rank": 6,
+        "score": -8.8125,
+        "gri_code_retrieved": "GRI 305-4",
+        "doc_id": 80,
+        "text": "Tính trung bình lượng phát thải nhà kính/1000 sản phẩm giảm từ: 1,01 tấn CO2 xuống 0,98 tấn CO2 tương đương 3,4%, (không bao gồm lượng khí nhà kính phát sinh do quá trình cải tiến mô hình sản xuất, R&D, đào tạo)."
+      },
+      {
+        "rank": 7,
+        "score": -9.0,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 515,
+        "text": "Để kiểm soát khí thải đảm bảo giảm tối đa nồng độ phát thải ra ngoài môi trường trong quá trình hoạt động, tất cả các dây chuyền sản xuất hóa chất tại những dự án, nhà máy của Công ty đã được đầu tư và lắp đặt hệ thống thu gom xử lý khí thải."
+      },
+      {
+        "rank": 8,
+        "score": -9.125,
+        "gri_code_retrieved": "GRI 305-4",
+        "doc_id": 39,
+        "text": "Hoạt động phát thải Đơn vị tính Năm 2022 Năm 2023 Ghi chú Cường độ phát thải tấn CO2/tấn SP 0,5463 0,5433 Giảm 0,56% Tổng lượng phát thải (A+B) tấn CO2/năm 501.395,5 515.635,3 Tăng 2,84% A."
+      },
+      {
+        "rank": 9,
+        "score": -9.375,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 38,
+        "text": "Dự án thu hồi CO2 trong dòng khí tự nhiên hiện hữu để giảm thiểu CO2 phát thải."
+      },
+      {
+        "rank": 10,
+        "score": -9.5312,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 78,
+        "text": "Các chỉ số phát thải được xem xét và đánh giá toàn diện nhằm tìm kiếm các sáng kiến giảm phát thải hiệu quả, qua đó triển khai các chiến lược giảm phát thải theo giai đoạn cụ thể."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 305-7",
+    "query": "Báo cáo có liệt kê nồng độ/khối lượng các khí gây ô nhiễm khác như NOx, SOx hoặc bụi mịn không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -6.2188,
+        "gri_code_retrieved": "GRI 301 - 1",
+        "doc_id": 270,
+        "text": "Sử dụng nguyên vật liệu bền vững Tần suất xảy ra Điểm 1 Điểm 2 Điểm 3 Điểm 4 khoảng thời gian Có thể xảy ra trên 1 năm/lần Xảy ra từ hàng quý đến năm Xảy ra hàng tuần đến hàng tháng Xảy ra từ ngày đến tuần Mức độ tác động Mức độ ô nhiễm (S) Điểm 1 Điểm 2 Điểm 3 Điểm 4 Phạm vi tác động Rất nhỏ và không nổi bật Cục bộ Cục bộ và trong công ty Công ty và bên ngoài Nồng độ gây ô nhiễm so với tiêu chuẩn môi trường Dưới ngưỡng cho phép đến 1 lần 1 đến 1,5 lần 1,5 lần Sử dụng các loại tài nguyên thiên nhiên Dùng nguồn năng lượng sạch (gió, ánh sáng mặt trời) Sử dụng thổ nhưỡng, nước."
+      },
+      {
+        "rank": 2,
+        "score": -6.332,
+        "gri_code_retrieved": "GRI 305-7",
+        "doc_id": 225,
+        "text": "Thành phần khí thải trong các phương tiện giao thông bao gồm; Bụi, NOx, SOx, CO."
+      },
+      {
+        "rank": 3,
+        "score": -6.9648,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 361,
+        "text": "Trong năm 2023, Công ty không có vi phạm về các quy định Pháp luật về môi trường: Số lần bị phạt: 0 lần Số tiền bị phạt: 0 đồng GRI GRI GRI BÁO CÁO THƯỜNG NIÊN 2023 THÔNG TIN CHUNG CHIẾN LƯỢC PHÁT TRIỂN TÌNH HÌNH HOẠT ĐỘNG BÁO CÁO PHÁT TRIỂN BỀN VỮNG QUẢN TRỊ CÔNG TY BÁO CÁO TÀI CHÍNH."
+      },
+      {
+        "rank": 4,
+        "score": -7.4219,
+        "gri_code_retrieved": "GRI 302-3",
+        "doc_id": 108,
+        "text": "GIA TĂNG NỘI LỰC VƯỢT QUA THÁCH THỨC KHẲNG ĐỊNH VỊ THẾ NÂNG TẦM VƯƠN CAO BÁO CÁO PHÁT TRIỂN BỀN VỮNG NĂNG LƯỢNG NĂM THỐNG KÊ Sản xuất Cải tiến mô hình sản xuất, R&D, đào tạo Điện (Kwh) 2.415.948 2.793.056 4.476.578 3.423,646 670.069 Bình quân (kwh/1 sp) 1,42 1,20 1,18 1,1 0,21 Gas (kg) 3.735 3.375 5.172 4.095 Bình quân (kg / 1000 sp) 1,91 1,45 1,36 1,33 Xăng/ Dầu (lít) 15.848 16.254 26.123 24.443 Bình quân (lít/ 1000 sp) 8,12 6,96 6,87 7,92."
+      },
+      {
+        "rank": 5,
+        "score": -7.4453,
+        "gri_code_retrieved": "GRI 305-7",
+        "doc_id": 227,
+        "text": "Bụi từ các công đoạn gia công thô như: bốc dỡ, ghép, cắt, bào, chà nhám; phần lớn bụi có kích thước lớn tại công ty chủ yếu được sinh ra từ quá trình bốc dỡ, cắt, bào trong quá trình ghép, các công đoạn như cưa, bào sinh ra một lượng bụi phát sinh rất lớn; bụi trong quá trình đánh bóng, chà nhám là bụi mịn và có kích thước, trọng lượng riêng nhỏ nên khả năng phát tán xa có ảnh hưởng đến toàn bộ nhà xưởng."
+      },
+      {
+        "rank": 6,
+        "score": -7.7031,
+        "gri_code_retrieved": "GRI 305-1",
+        "doc_id": 224,
+        "text": "vn nhiễm phát tán vào môi trường xung quanh làm cho môi trường không khí bị ảnh hưởng."
+      },
+      {
+        "rank": 7,
+        "score": -7.7539,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 83,
+        "text": "BÁO CÁO PHÁT TRIỂN BỀN VỮNG GIA TĂNG NỘI LỰC VƯỢT QUA THÁCH THỨC KHẲNG ĐỊNH VỊ THẾ NÂNG TẦM VƯƠN CAO CẢI TIẾN KHÔNG NGỪNG CHUYỂN ĐỔI NHIÊN LIỆU SẢN XUẤT CẢI TIẾN KHÔNG NGỪNG CÁC CHƯƠNG TRÌNH NHẰM GÓP PHẦN GIẢM PHÁT THẢI KHÍ NHÀ KÍNH CÙNG VỚI ĐÓ"
+      },
+      {
+        "rank": 8,
+        "score": -8.0078,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 272,
+        "text": "Tài nguyên hữu hạn Sử dụng, khai thác và làm ô nhiễm các nguồn tài nguyên Phàn nàn của các bên liên quan Không Có phản ánh Khiếu nại Khiếu nại Vi phạm pháp luật và các yêu cầu khác Không Nguy cơ vi phạm Có dấu hiệu vi phạm Vi phạm Khả năng kiểm soát Đã được kiểm soát Có thể kiểm soát nội bộ Khó kiểm soát nội bộ Không kiểm soát đuợc Mức độ Điểm cộng PL 63/02 BH/SĐ: 09/01/17 GMP PIC/S, GMP EU, GACP GMP WHO, GMP KHÁC ISO9001, ISO14001, OHSAS, ISO22000, HACCP, GDP, GSP +0,5 +0,3 +0,1 Khả năng gây ra tác động bất lợi Tần suất xảy ra được đánh giá trên khoảng thời gian xảy ra sự cố."
+      },
+      {
+        "rank": 9,
+        "score": -8.1875,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 392,
+        "text": "Tất cả các chỉ số về không khí như bụi, tiếng ồn, CO, SO2, NO2, v."
+      },
+      {
+        "rank": 10,
+        "score": -8.3047,
+        "gri_code_retrieved": "GRI 303",
+        "doc_id": 286,
+        "text": "coli hoặc Coliform chịu nhiệt TCVN 6187-1:2019 (ISO 9308-1:2014) (E)) CFU/100 mL Asen (As) SMEWW 3113B:2023 mg/L 0,0072 0,01(a) Clo dư tự do TCVN 6225-2:2012 mg/L 0,03 0,2 1(b) Độ đục SMEWW 2130B:2023 NTU 0,6 Màu sắc TCVN 6185:2015 (Phương pháp C) TCU 1,5 Mùi, vị Phương pháp cảm quan - Không có mùi, vị lạ Không có mùi, vị lạ pH TCVN 6492:2011 (ISO 10523:2008) - 7,26 6 8,5 Amoni (NH3 và NH4+ tính theo N) TCVN 6179-1:1996 (ISO 7150-1:1984 (E)) mg/L 0,03 0,3 Chì số pecmanganat TCVN 6186:1996 (ISO 8467:1993(E)) mg/L 0,9(c) Chloride (Cl-) TCVN 6194:1996 mg/L 23,0 Độ cứng, tính theo CaCO3 TCVN 6224:1996 mg/L Fluor (F) SMEWW 4500-F-."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 306-3",
+    "query": "Báo cáo có thống kê tổng khối lượng chất thải phát sinh và phân loại (nguy hại/không nguy hại) không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -5.6016,
+        "gri_code_retrieved": "GRI 306-5",
+        "doc_id": 55,
+        "text": "Chất thải nguy hại: phát sinh với khối lượng 155.714 kg vào năm 2023 và 324.926 kg vào năm 2022, được phân loại, thu gom tại nguồn, lưu chứa tạm tại kho chứa CTNH của Nhà máy sau đó chuyển giao cho đơn vị đủ năng lực xử lý theo quy định của pháp luật."
+      },
+      {
+        "rank": 2,
+        "score": -5.6641,
+        "gri_code_retrieved": "GRI 306-4",
+        "doc_id": 172,
+        "text": "Đối với quản lý chất thải rắn thông thường Hằng năm, Tập đoàn phối hợp với các đơn vị có thẩm quyền thực hiện thống kê và báo cáo thực hiện quản lý chất thải nguy hại."
+      },
+      {
+        "rank": 3,
+        "score": -6.4648,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 361,
+        "text": "Trong năm 2023, Công ty không có vi phạm về các quy định Pháp luật về môi trường: Số lần bị phạt: 0 lần Số tiền bị phạt: 0 đồng GRI GRI GRI BÁO CÁO THƯỜNG NIÊN 2023 THÔNG TIN CHUNG CHIẾN LƯỢC PHÁT TRIỂN TÌNH HÌNH HOẠT ĐỘNG BÁO CÁO PHÁT TRIỂN BỀN VỮNG QUẢN TRỊ CÔNG TY BÁO CÁO TÀI CHÍNH. #4  score=-7.8750  GRI=GRI 305-1, GRI 305-2  doc_id=446 Trong số các công ty con của chúng tôi, MHT và MCH đã báo cáo về lượng phát thải KNK trực tiếp và gián tiếp (Phạm vi 1-2) từ các nguồn phát thải chủ yếu."
+      },
+      {
+        "rank": 4,
+        "score": -7.8750,
+        "gri_code_retrieved": "GRI 305-1",
+        "doc_id": 446,
+        "text": "Trong số các công ty con của chúng tôi, MHT và MCH đã báo cáo về lượng phát thải KNK trực tiếp và gián tiếp (Phạm vi 1-2) từ các nguồn phát thải chủ yếu."
+      },
+      {
+        "rank": 5,
+        "score": -7.9805,
+        "gri_code_retrieved": "GRI 306-4",
+        "doc_id": 171,
+        "text": "Giảm thiểu tác động của mùi hôi từ khu chứa rác tập trung Hằng năm, Tập đoàn phối hợp với các đơn vị có chức năng và thẩm quyền thực hiện quản lý, phân loại, thu gom chất thải rắn thông thường theo quy định nhằm thực hiện thống kê chất thải rắn sinh hoạt và chất thải rắn công nghiệp thông thường (bao gồm cả phát sinh thường xuyên và đột xuất) phát sinh tại các nhà máy."
+      },
+      {
+        "rank": 6,
+        "score": -8.0234,
+        "gri_code_retrieved": "GRI 306-5",
+        "doc_id": 525,
+        "text": "Tất cả chất thải được phân loại ngay tại nguồn và chuyển giao cho các đơn vị có chức năng để xử lý."
+      },
+      {
+        "rank": 7,
+        "score": -8.2109,
+        "gri_code_retrieved": "GRI 303-4",
+        "doc_id": 406,
+        "text": "NƯỚC THẢI SINH HOẠT NƯỚC THẢI SẢN XUẤT NƯỚC MƯA MẶT TRÀN Bảng so sánh chất lượng nước thải 2022 - 2023 Bảng so sánh lượng nước sử dụng 2022 - 2023 96,000 94,000 92,000 90,000 88,000 86,000 84,000 82,000 80,000 78,000 CHẤT THẢI NGUY HẠI NƯỚC THẢI ĐVT TỔNG m3 25.756 30.387 NƯỚC ĐVT TỔNG m3 145.468 163.315."
+      },
+      {
+        "rank": 8,
+        "score": -8.4062,
+        "gri_code_retrieved": "GRI 303-4",
+        "doc_id": 366,
+        "text": "Tổng lượng nước thải phát sinh: 30.387 m³. #9  score=-8.4062  GRI=GRI 305-1 GRI 305-2  doc_id=143 Theo đó, bên cạnh việc các mục tiêu phát triển bền vững (môi trường, xã hội và cộng đồng), các thông tin về phát thải khí nhà kính trực tiếp và gián tiếp đã được yêu cầu công bố trong báo cáo thường niên của các doanh nghiệp niêm yết."
+      },
+      {
+        "rank": 9,
+        "score": -8.4062,
+        "gri_code_retrieved": "GRI 305-1 GRI 305-2",
+        "doc_id": 143,
+        "text": "Theo đó, bên cạnh việc các mục tiêu phát triển bền vững (môi trường, xã hội và cộng đồng), các thông tin về phát thải khí nhà kính trực tiếp và gián tiếp đã được yêu cầu công bố trong báo cáo thường niên của các doanh nghiệp niêm yết."
+      },
+      {
+        "rank": 10,
+        "score": -8.5312,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 352,
+        "text": "Các nguồn phát thải này đã được kiểm soát, đo kiểm, duy trì ở mức độ phù hợp và được báo cáo định kỳ theo quy định của Pháp luật.  "
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 306-4",
+    "query": "Doanh nghiệp có báo cáo lượng chất thải được chuyển hướng để tái chế hoặc tái sử dụng không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -6.207,
+        "gri_code_retrieved": "GRI 306-3",
+        "doc_id": 492,
+        "text": "Trong các lĩnh vực kinh doanh của mình, chúng tôi quản lý nhiều loại chất thải khác nhau, tập trung giảm lượng chất thải phát sinh, tăng cường tái chế và đảm bảo tuân thủ quy trình xử lý. #2  score=-6.2422  GRI=GRI 305-1, GRI 305-2  doc_id=446 Trong số các công ty con của chúng tôi, MHT và MCH đã báo cáo về lượng phát thải KNK trực tiếp và gián tiếp (Phạm vi 1-2) từ các nguồn phát thải chủ yếu."
+      },
+      {
+        "rank": 2,
+        "score": -6.2422,
+        "gri_code_retrieved": "GRI 305-1",
+        "doc_id": 446,
+        "text": "Trong số các công ty con của chúng tôi, MHT và MCH đã báo cáo về lượng phát thải KNK trực tiếp và gián tiếp (Phạm vi 1-2) từ các nguồn phát thải chủ yếu."
+      },
+      {
+        "rank": 3,
+        "score": -6.8906,
+        "gri_code_retrieved": "GRI 306-4",
+        "doc_id": 69,
+        "text": "Áp dụng các phương pháp tái chế và xử lý chất thải để giảm thiểu tác động đến môi trường."
+      },
+      {
+        "rank": 4,
+        "score": -7.6953,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 424,
+        "text": "y Các báo cáo sáng kiến tiết kiệm năng lượng (cung cấp các sản phẩm và dịch vụ tiết kiệm năng lượng hoặc sử dụng năng lượng tái tạo); báo cáo kết quả của các sáng kiến này:."
+      },
+      {
+        "rank": 5,
+        "score": -7.7344,
+        "gri_code_retrieved": "GRI 301-2",
+        "doc_id": 236,
+        "text": "vn b) Báo cáo tỉ lệ phần trăm nguyên vật liệu được tái chế được sử dụng để sản xuất sản phẩm và dịch vụ chính của tổ chức. #6  score=-7.9180  GRI=GRI 305-1 GRI 305-2  doc_id=143 Theo đó, bên cạnh việc các mục tiêu phát triển bền vững (môi trường, xã hội và cộng đồng), các thông tin về phát thải khí nhà kính trực tiếp và gián tiếp đã được yêu cầu công bố trong báo cáo thường niên của các doanh nghiệp niêm yết."
+      },
+      {
+        "rank": 6,
+        "score": -7.9180,
+        "gri_code_retrieved": "GRI 305-1 GRI 305-2",
+        "doc_id": 143,
+        "text": "Theo đó, bên cạnh việc các mục tiêu phát triển bền vững (môi trường, xã hội và cộng đồng), các thông tin về phát thải khí nhà kính trực tiếp và gián tiếp đã được yêu cầu công bố trong báo cáo thường niên của các doanh nghiệp niêm yết."
+      },
+      {
+        "rank": 7,
+        "score": -8.1094,
+        "gri_code_retrieved": "GRI 306-3",
+        "doc_id": 493,
+        "text": "Chúng tôi nhận thức tầm quan trọng của việc áp dụng mô hình kinh tế tuần hoàn, đặc biệt là trong các hoạt động phát sinh chất thải và tối ưu hóa nguồn lực cho các công ty đặt người tiêu dùng làm trọng tâm."
+      },
+      {
+        "rank": 8,
+        "score": -8.4531,
+        "gri_code_retrieved": "GRI 306-3",
+        "doc_id": 489,
+        "text": "Công ty con Lượng chất thải (Tấn) Tổng cộng Nguy hại Không nguy hại Khác MHT 11.932 8.127 1.517 2.288 27.405 6.364 21.041 - MML 25.414 24.372 24.213 23.708 MCH 31.143 30.995 55.291٢٣ 54.832 WCM 2.477 2.470 - 1.905 1.897 - Bảng 5 Lượng nước sử dụng tại các công ty con của Masan năm 2022 và 2023 Bảng 6 Chất thải phát sinh trong các công ty con của Masan năm 2022 và 2023 tiêu thụ nước hiện tại và phê duyệt các hoạt động tái chế nước có mục tiêu."
+      },
+      {
+        "rank": 9,
+        "score": -8.5625,
+        "gri_code_retrieved": "GRI 306-4",
+        "doc_id": 391,
+        "text": "Đ ối với các sản phẩm phế có thể tái chế để sản xuất lại chỉ chiếm một phần nhỏ do hầu hết yêu cầu nguyên liệu đầu vào của các chủng loại sản phẩm đều là hạt nhựa nguyên sinh, tuy nhiên việc tái chế giúp Nhựa Tiền Phong không cần sử dụng nguyên vật liệu tái chế mua ngoài và phát sinh phế liệu cần xử lý trong quá trình sản xuất."
+      },
+      {
+        "rank": 10,
+        "score": -8.5625,
+        "gri_code_retrieved": "GRI 302-5",
+        "doc_id": 221,
+        "text": "NGÀNH THÉP Các công ty trong ngành đang đẩy mạnh việc đầu tư, nghiên cứu về công nghệ sản xuất như phương pháp điện hóa mới sử dụng năng lượng tái tạo để sản xuất sắt ở nhiệt độ thấp hơn, giúp giảm đáng kể lượng khí thải hay sử dụng hydro xanh được sản xuất bằng điện tái tạo, có khả năng giảm 95% lượng khí thải carbon so với các phương pháp truyền thống."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 306-5",
+    "query": "Báo cáo có thông tin về khối lượng chất thải bị tiêu hủy hoặc chôn lấp không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -4.8633,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 361,
+        "text": "Trong năm 2023, Công ty không có vi phạm về các quy định Pháp luật về môi trường: Số lần bị phạt: 0 lần Số tiền bị phạt: 0 đồng GRI GRI GRI BÁO CÁO THƯỜNG NIÊN 2023 THÔNG TIN CHUNG CHIẾN LƯỢC PHÁT TRIỂN TÌNH HÌNH HOẠT ĐỘNG BÁO CÁO PHÁT TRIỂN BỀN VỮNG QUẢN TRỊ CÔNG TY BÁO CÁO TÀI CHÍNH. #2  score=-6.6445  GRI=GRI 305-1 GRI 305-2  doc_id=143 Theo đó, bên cạnh việc các mục tiêu phát triển bền vững (môi trường, xã hội và cộng đồng), các thông tin về phát thải khí nhà kính trực tiếp và gián tiếp đã được yêu cầu công bố trong báo cáo thường niên của các doanh nghiệp niêm yết. #3  score=-7.3203  GRI=GRI 305-1, GRI 305-2  doc_id=446 Trong số các công ty con của chúng tôi, MHT và MCH đã báo cáo về lượng phát thải KNK trực tiếp và gián tiếp (Phạm vi 1-2) từ các nguồn phát thải chủ yếu."
+      },
+      {
+        "rank": 2,
+        "score": -6.6445,
+        "gri_code_retrieved": "GRI 305-1 GRI 305-2",
+        "doc_id": 143,
+        "text": "Theo đó, bên cạnh việc các mục tiêu phát triển bền vững (môi trường, xã hội và cộng đồng), các thông tin về phát thải khí nhà kính trực tiếp và gián tiếp đã được yêu cầu công bố trong báo cáo thường niên của các doanh nghiệp niêm yết."
+      },
+      {
+        "rank": 3,
+        "score": -7.3203,
+        "gri_code_retrieved": "GRI 305-1, GRI 305-2",
+        "doc_id": 446,
+        "text": "Trong số các công ty con của chúng tôi, MHT và MCH đã báo cáo về lượng phát thải KNK trực tiếp và gián tiếp (Phạm vi 1-2) từ các nguồn phát thải chủ yếu."
+      },
+      {
+        "rank": 4,
+        "score": -8.0469,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 23,
+        "text": "Điều này đòi hỏi Chúng tôi phải không ngừng cải tiến quy trình sản xuất và quản lý để đáp ứng tốt các yêu cầu về giảm phát thải và công khai những thông tin này."
+      },
+      {
+        "rank": 5,
+        "score": -8.7344,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 83,
+        "text": "BÁO CÁO PHÁT TRIỂN BỀN VỮNG GIA TĂNG NỘI LỰC VƯỢT QUA THÁCH THỨC KHẲNG ĐỊNH VỊ THẾ NÂNG TẦM VƯƠN CAO CẢI TIẾN KHÔNG NGỪNG CHUYỂN ĐỔI NHIÊN LIỆU SẢN XUẤT CẢI TIẾN KHÔNG NGỪNG CÁC CHƯƠNG TRÌNH NHẰM GÓP PHẦN GIẢM PHÁT THẢI KHÍ NHÀ KÍNH CÙNG VỚI ĐÓ"
+      },
+      {
+        "rank": 6,
+        "score": -8.8438,
+        "gri_code_retrieved": "GRI 305-1",
+        "doc_id": 442,
+        "text": "Tính toán, báo cáo lượng phát thải khí nhà kính Phạm vi 1 & 2 và mức giảm phát thải."
+      },
+      {
+        "rank": 7,
+        "score": -8.8438,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 79,
+        "text": "Tổng lượng phát thải đã giảm 827,08 tấn CO2/năm, từ 3.831,77 tấn CO2 năm 2022 xuống 3.009,92 tấn CO2 năm 2023."
+      },
+      {
+        "rank": 8,
+        "score": -9.1641,
+        "gri_code_retrieved": "GRI 305-3",
+        "doc_id": 76,
+        "text": "MỞ RỘNG kiểm kê phát thải nhà kính đến 100% đơn vị từ trụ sở chính, văn phòng các chi nhánh và hệ thống cửa hàng khắp cả nước GIA TĂNG NỘI LỰC VƯỢT QUA THÁCH THỨC KHẲNG ĐỊNH VỊ THẾ NÂNG TẦM VƯƠN CAO BÁO CÁO PHÁT TRIỂN BỀN VỮNG KHÍ NHÀ KÍNH XÁC ĐỊNH PHẠM VI LỰA CHỌN VÀ THIẾT LẬP CƠ SỞ THỰC HIỆN KIỂM KÊ BÁO CÁO QUẢN LÝ CHẤT LƯỢNG THẨM ĐỊNH CÁC BƯỚC KIỂM KÊ VÀ BÁO CÁO PHÁT THẢI KHÍ NHÀ KÍNH TIÊU CHUẨN KIỂM KÊ VÀ BÁO CÁO KHÍ NHÀ KÍNH Nguồn: Sổ tay hướng dẫn báo cáo phát thải khí nhà kính."
+      },
+      {
+        "rank": 9,
+        "score": -9.2188,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 346,
+        "text": "Toàn bộ lượng nước thải ra môi trường đều được xử lý sơ bộ và được thực hiện đo đạc định kỳ bởi đơn vị thứ 3, các kết quả kiểm tra đều phù hợp với quy định của các cơ quan chức năng và được lập thành báo cáo Công tác Bảo vệ Môi trường theo định kỳ như quy định của Pháp luật."
+      },
+      {
+        "rank": 10,
+        "score": -9.3203,
+        "gri_code_retrieved": "GRI 306-4",
+        "doc_id": 172,
+        "text": "Đối với quản lý chất thải rắn thông thường Hằng năm, Tập đoàn phối hợp với các đơn vị có thẩm quyền thực hiện thống kê và báo cáo thực hiện quản lý chất thải nguy hại."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 307-1",
+    "query": "Doanh nghiệp có xác nhận tình trạng tuân thủ pháp luật môi trường (số tiền phạt hoặc số vụ vi phạm) không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -1.6104,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 361,
+        "text": "Trong năm 2023, Công ty không có vi phạm về các quy định Pháp luật về môi trường: Số lần bị phạt: 0 lần Số tiền bị phạt: 0 đồng GRI GRI GRI BÁO CÁO THƯỜNG NIÊN 2023 THÔNG TIN CHUNG CHIẾN LƯỢC PHÁT TRIỂN TÌNH HÌNH HOẠT ĐỘNG BÁO CÁO PHÁT TRIỂN BỀN VỮNG QUẢN TRỊ CÔNG TY BÁO CÁO TÀI CHÍNH."
+      },
+      {
+        "rank": 2,
+        "score": -2.6309,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 26,
+        "text": "Năm 2023, Công ty không có ghi nhận nào về việc vi phạm các quy định pháp luật về môi trường."
+      },
+      {
+        "rank": 3,
+        "score": -5.4727,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 522,
+        "text": "Năm 2023, Công ty không vi phạm các quy định và không bị xử phạt liên quan đến lĩnh vực môi trường."
+      },
+      {
+        "rank": 4,
+        "score": -6.2109,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 248,
+        "text": "Không b) Tổng số tiền do bị xử phạt vi phạm do không tuân thủ luật pháp và các quy định về môi trường."
+      },
+      {
+        "rank": 5,
+        "score": -6.4766,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 326,
+        "text": "- Tuân thủ các quy định về môi trường: + Công ty tuân thủ các quy định pháp luật về môi trường và thực hiện theo hướng dẫn của cơ quan quản lý môi trường."
+      },
+      {
+        "rank": 6,
+        "score": -6.5195,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 328,
+        "text": "Năm 2023 Công ty không có sự cố hay vi phạm nào liên quan đến môi trường."
+      },
+      {
+        "rank": 7,
+        "score": -7.3828,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 247,
+        "text": "Tuân thủ pháp luật về bảo vệ môi trường: a) Số lần bị xử phạt vi phạm do không tuân thủ luật pháp và các quy định về môi trường."
+      },
+      {
+        "rank": 8,
+        "score": -7.5234,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 433,
+        "text": "b) Tổng số tiền do bị xử phạt vi phạm do không tuân thủ luật pháp và các quy định về môi trường: 0 đồng."
+      },
+      {
+        "rank": 9,
+        "score": -8.2969,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 357,
+        "text": "Tuân thủ về môi trường Là doanh nghiệp với định hướng sản xuất xanh, BMP luôn nỗ lực nhằm hạn chế ảnh hưởng tới môi trường trong quá trình hoạt động sản xuất kinh doanh của doanh nghiệp."
+      },
+      {
+        "rank": 10,
+        "score": -8.4219,
+        "gri_code_retrieved": "GRI 301 - 1",
+        "doc_id": 270,
+        "text": "Sử dụng nguyên vật liệu bền vững Tần suất xảy ra Điểm 1 Điểm 2 Điểm 3 Điểm 4 khoảng thời gian Có thể xảy ra trên 1 năm/lần Xảy ra từ hàng quý đến năm Xảy ra hàng tuần đến hàng tháng Xảy ra từ ngày đến tuần Mức độ tác động Mức độ ô nhiễm (S) Điểm 1 Điểm 2 Điểm 3 Điểm 4 Phạm vi tác động Rất nhỏ và không nổi bật Cục bộ Cục bộ và trong công ty Công ty và bên ngoài Nồng độ gây ô nhiễm so với tiêu chuẩn môi trường Dưới ngưỡng cho phép đến 1 lần 1 đến 1,5 lần 1,5 lần Sử dụng các loại tài nguyên thiên nhiên Dùng nguồn năng lượng sạch (gió, ánh sáng mặt trời) Sử dụng thổ nhưỡng, nước."
+      }
+    ]
+  },
+  {
+    "query_id": "GRI 308-1",
+    "query": "Báo cáo có đề cập đến việc đánh giá các nhà cung cấp mới theo tiêu chí môi trường không?",
+    "top_k_contexts": [
+      {
+        "rank": 1,
+        "score": -6.3086,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 361,
+        "text": "Trong năm 2023, Công ty không có vi phạm về các quy định Pháp luật về môi trường: Số lần bị phạt: 0 lần Số tiền bị phạt: 0 đồng GRI GRI GRI BÁO CÁO THƯỜNG NIÊN 2023 THÔNG TIN CHUNG CHIẾN LƯỢC PHÁT TRIỂN TÌNH HÌNH HOẠT ĐỘNG BÁO CÁO PHÁT TRIỂN BỀN VỮNG QUẢN TRỊ CÔNG TY BÁO CÁO TÀI CHÍNH."
+      },
+      {
+        "rank": 2,
+        "score": -6.6445,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 411,
+        "text": "Báo cáo đánh giá liên quan đến trách nhiệm về môi trường và xã hội Đánh giá liên quan đến các chỉ tiêu môi trường Với hệ thống quản lý môi trường theo tiêu chuẩn ISO 14001:2015, các chỉ tiêu môi trường tại Công ty được kiểm soát chặt chẽ nhằm nâng cao điều kiện làm việc của người lao động và đáp ứng các quy định của pháp luật."
+      },
+      {
+        "rank": 3,
+        "score": -6.9023,
+        "gri_code_retrieved": "GRI 306-5",
+        "doc_id": 269,
+        "text": "Chất thải rắn, chất thải sinh hoạt, chất thải nguy hại Tài nguyên thiên nhiên, nước thải Ứng với mỗi khía cạnh là các biện pháp quản lý nhằm hạn chế sự tác động tới môi trường Tác động đối với môi trường gắn với mỗi khía cạnh môi trường được đánh giá trên 2 mặt: Công ty cổ phần Traphaco tiếp tục duy trì tiêu chí Tiêu chuẩn lựa chọn cạnh tranh nhà cung ứng trong đó thể hiện rõ việc công ty khuyến khích các nhà cung ứng áp dụng hệ thống quản lý môi trường, an toàn, đảm báo các nhà cung ứng cùng đi trên con đường phát triển bền vững vì cộng đồng. #4  score=-10.1719  GRI=GRI 305-1 GRI 305-2  doc_id=143 Theo đó, bên cạnh việc các mục tiêu phát triển bền vững (môi trường, xã hội và cộng đồng), các thông tin về phát thải khí nhà kính trực tiếp và gián tiếp đã được yêu cầu công bố trong báo cáo thường niên của các doanh nghiệp niêm yết."
+      },
+      {
+        "rank": 4,
+        "score": -10.1719,
+        "gri_code_retrieved": "GRI 305-1 GRI 305-2",
+        "doc_id": 143,
+        "text": "Theo đó, bên cạnh việc các mục tiêu phát triển bền vững (môi trường, xã hội và cộng đồng), các thông tin về phát thải khí nhà kính trực tiếp và gián tiếp đã được yêu cầu công bố trong báo cáo thường niên của các doanh nghiệp niêm yết."
+      },
+      {
+        "rank": 5,
+        "score": -10.2031,
+        "gri_code_retrieved": "GRI 305-7",
+        "doc_id": 268,
+        "text": "Các khía cạnh môi trường trong chuỗi cung ứng Ô nhiễm môi trường không khí, bụi, tiếng ồn."
+      },
+      {
+        "rank": 6,
+        "score": -10.5234,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 83,
+        "text": "BÁO CÁO PHÁT TRIỂN BỀN VỮNG GIA TĂNG NỘI LỰC VƯỢT QUA THÁCH THỨC KHẲNG ĐỊNH VỊ THẾ NÂNG TẦM VƯƠN CAO CẢI TIẾN KHÔNG NGỪNG CHUYỂN ĐỔI NHIÊN LIỆU SẢN XUẤT CẢI TIẾN KHÔNG NGỪNG CÁC CHƯƠNG TRÌNH NHẰM GÓP PHẦN GIẢM PHÁT THẢI KHÍ NHÀ KÍNH CÙNG VỚI ĐÓ"
+      },
+      {
+        "rank": 7,
+        "score": -10.6719,
+        "gri_code_retrieved": "GRI 305-5",
+        "doc_id": 296,
+        "text": "Phổ biến, ký cam kết các nội quy về an toàn, môi trường với tất cả các nhà thầu/ nhà cung ứng khi vào công ty làm việc."
+      },
+      {
+        "rank": 8,
+        "score": -10.7578,
+        "gri_code_retrieved": "GRI 302-4",
+        "doc_id": 548,
+        "text": "Hàng tháng thống kê và đánh giá mức độ hoàn thành công việc có xem xét tiêu chí sử dụng năng lượng tiết kiệm, hiệu quả."
+      },
+      {
+        "rank": 9,
+        "score": -11.1094,
+        "gri_code_retrieved": "GRI 307-1",
+        "doc_id": 346,
+        "text": "Toàn bộ lượng nước thải ra môi trường đều được xử lý sơ bộ và được thực hiện đo đạc định kỳ bởi đơn vị thứ 3, các kết quả kiểm tra đều phù hợp với quy định của các cơ quan chức năng và được lập thành báo cáo Công tác Bảo vệ Môi trường theo định kỳ như quy định của Pháp luật."
+      },
+      {
+        "rank": 10,
+        "score": -11.1328,
+        "gri_code_retrieved": "GRI 307 - 1",
+        "doc_id": 360,
+        "text": "Hàng quý/hàng năm, Công ty đều thực hiện quan trắc môi trường và báo cáo lên các cơ quan quản lý."
+      }
+    ]
+  }
+]
